@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · MAST20035 · Operations Research"
+  short_description: "Study MAST20035 and resume your review queue"
+  default_prompt: "Use $h1-mast20035 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · COMP20008 · Elements of Data Processing"
+  short_description: "Study COMP20008 and resume your review queue"
+  default_prompt: "Use $h1-comp20008 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

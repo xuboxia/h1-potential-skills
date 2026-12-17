@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · MGMT20005 · Business Decision Analysis"
+  short_description: "Study MGMT20005 and resume your review queue"
+  default_prompt: "Use $h1-mgmt20005 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

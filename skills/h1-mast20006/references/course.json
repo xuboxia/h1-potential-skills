@@ -1,0 +1,143 @@
+{
+  "code": "MAST20006",
+  "title": "Probability for Statistics",
+  "focus": "Start with the random object, support and conditioning event. Check any independence assumptions. For R, distinguish the simulated quantity from the theoretical target.",
+  "topics": [
+    {
+      "id": "part-1",
+      "title": "Introduction to Probability",
+      "recall": "Explain which symmetry or observation justifies your probability assignment."
+    },
+    {
+      "id": "part-2",
+      "title": "Sample Space and Events",
+      "recall": "Write the sample space at the level needed to describe the event without ambiguity."
+    },
+    {
+      "id": "part-3",
+      "title": "Probability Models",
+      "recall": "Check non-negativity, total mass and additivity for a proposed probability assignment."
+    },
+    {
+      "id": "part-4",
+      "title": "Conditional Probability",
+      "recall": "Identify the new sample space after conditioning and rewrite a conditional event as a ratio."
+    },
+    {
+      "id": "part-5",
+      "title": "Independent Events",
+      "recall": "Distinguish disjointness from independence and identify the zero-probability exception."
+    },
+    {
+      "id": "part-6",
+      "title": "Total Probability and Bayes",
+      "recall": "Partition the evidence by possible causes before reversing a conditional probability."
+    },
+    {
+      "id": "part-7",
+      "title": "Discrete Random Variables",
+      "recall": "Identify the support and normalising constant of a discrete distribution."
+    },
+    {
+      "id": "part-8",
+      "title": "Mathematical Expectation",
+      "recall": "Compute an expectation two ways and explain when an indicator decomposition is helpful."
+    },
+    {
+      "id": "part-9",
+      "title": "Moments and Variability",
+      "recall": "Translate a second moment into variance and check the result under a change of scale."
+    },
+    {
+      "id": "part-10",
+      "title": "Bernoulli and Binomial Models",
+      "recall": "Identify the trial, success event and independence assumptions behind a binomial count."
+    },
+    {
+      "id": "part-11",
+      "title": "MGFs and Waiting-Time Distributions",
+      "recall": "Specify whether a waiting time counts trials or failures and check its smallest possible value."
+    },
+    {
+      "id": "part-12",
+      "title": "Poisson Models",
+      "recall": "Explain which rate and exposure interval determine a Poisson count."
+    },
+    {
+      "id": "part-13",
+      "title": "Densities, distribution functions and empirical distributions",
+      "recall": "Move between a density and a distribution function while keeping the support visible."
+    },
+    {
+      "id": "part-14",
+      "title": "Continuous moments, generating functions and quantiles",
+      "recall": "Find a quantile by inversion and state which moment information is required for a variance."
+    },
+    {
+      "id": "part-15",
+      "title": "Uniform and exponential models",
+      "recall": "Decide whether a waiting-time model has the memoryless property and justify the decision."
+    },
+    {
+      "id": "part-16",
+      "title": "Gamma and chi-square distributions",
+      "recall": "State whether the gamma parameter is a rate or a scale before connecting it to chi-square."
+    },
+    {
+      "id": "part-17",
+      "title": "Distributions under transformation",
+      "recall": "Identify every inverse branch of a transformation and find the new support."
+    },
+    {
+      "id": "part-18",
+      "title": "Joint laws, marginals and trinomial counts",
+      "recall": "Draw the joint support before summing or integrating to obtain a marginal."
+    },
+    {
+      "id": "part-19",
+      "title": "Covariance, correlation and conditioning",
+      "recall": "Use iterated expectation to separate within-group and between-group effects."
+    },
+    {
+      "id": "part-20",
+      "title": "Transformations of pairs",
+      "recall": "Draw the transformed region and check the direction of the Jacobian."
+    },
+    {
+      "id": "part-21",
+      "title": "Independent samples, sums and probability bounds",
+      "recall": "State the assumptions needed to add variances and decide which probability bound is available."
+    },
+    {
+      "id": "part-22",
+      "title": "Normal Distribution Foundations",
+      "recall": "Standardise a normal variable and draw the tail whose probability you need."
+    },
+    {
+      "id": "part-23",
+      "title": "Functions of Normal Samples",
+      "recall": "Distinguish a standardised mean from a studentised mean and identify the degrees of freedom."
+    },
+    {
+      "id": "part-24",
+      "title": "Central Limit Theorem",
+      "recall": "State the centring, scaling and conditions in a central limit approximation."
+    },
+    {
+      "id": "part-25",
+      "title": "Normal Approximations to Counts",
+      "recall": "Use a continuity correction and explain which half-unit boundary represents the event."
+    },
+    {
+      "id": "part-26",
+      "title": "Limiting MGFs",
+      "recall": "Identify the neighbourhood of zero needed for an MGF convergence argument."
+    },
+    {
+      "id": "part-27",
+      "title": "Bivariate Normal Distribution",
+      "recall": "Use a conditional normal law to connect correlation to the conditional mean and variance."
+    }
+  ],
+  "edition": "starter"
+}

@@ -1,0 +1,63 @@
+{
+  "code": "ECON20005",
+  "title": "Competition and Strategy",
+  "focus": "Identify information sets and the move order. Require a complete strategy at each relevant contingency and check profitable deviations.",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "Game-Theoretic Foundations and Representation",
+      "recall": "Specify the players, information, feasible strategies and preferences before choosing an equilibrium concept."
+    },
+    {
+      "id": "T02",
+      "title": "Sequential Games, Backward Induction and SPNE",
+      "recall": "Write a complete contingent strategy at every node, including nodes outside the equilibrium path."
+    },
+    {
+      "id": "T03",
+      "title": "Simultaneous Games with Pure Discrete Strategies",
+      "recall": "Mark unilateral best responses and explain what would rule out a proposed pure equilibrium."
+    },
+    {
+      "id": "T04",
+      "title": "Mixed Strategies and Best-Response Geometry",
+      "recall": "Use the other player's indifference to recover a mixing probability and check boundary cases."
+    },
+    {
+      "id": "T05",
+      "title": "Repeated Games, Trigger Strategies and Collusion",
+      "recall": "Compare a one-period deviation gain with the discounted cost of future punishment."
+    },
+    {
+      "id": "T06",
+      "title": "Industrial Organisation I: Monopoly, Cournot, Stackelberg and Bertrand",
+      "recall": "Contrast simultaneous quantity choices with a leader committing before a follower responds."
+    },
+    {
+      "id": "T07",
+      "title": "Product Differentiation, Location, R&D Races and Rent-Seeking",
+      "recall": "Locate the indifferent customer before computing demand for a differentiated product."
+    },
+    {
+      "id": "T08",
+      "title": "Adverse Selection, Signalling and Screening",
+      "recall": "Explain who has private information and which incentive constraint prevents imitation."
+    },
+    {
+      "id": "T09",
+      "title": "Moral Hazard and Incentive Contracts",
+      "recall": "State which action cannot be observed and how the contract changes incentives."
+    },
+    {
+      "id": "T10",
+      "title": "Collective Action, Externalities and Network Effects",
+      "recall": "Separate private and social marginal benefits and predict the direction of the participation gap."
+    },
+    {
+      "id": "T11",
+      "title": "Auctions and Strategic Bidding",
+      "recall": "Compare what a winner pays in two auction formats and state the value assumptions."
+    }
+  ],
+  "edition": "starter"
+}

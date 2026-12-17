@@ -1,0 +1,58 @@
+{
+  "code": "FNCE20005",
+  "title": "Corporate Financial Decision Making",
+  "focus": "Identify whose cash flows are being valued. Separate operating effects, financing effects and tax assumptions before computing project or equity value.",
+  "topics": [
+    {
+      "id": "payout-franking",
+      "title": "Payout, Franking, and Rights Issues",
+      "recall": "Reconcile a payout with the value left in the company and state who can use franking credits."
+    },
+    {
+      "id": "leases-raising",
+      "title": "Leases and Debt-like Financing",
+      "recall": "Compare leasing with borrowing to buy on a common after-tax timeline."
+    },
+    {
+      "id": "wacc-capital",
+      "title": "WACC and Capital Structure",
+      "recall": "Explain how you would move from business risk to a project discount rate at target leverage."
+    },
+    {
+      "id": "advanced-budgeting",
+      "title": "Advanced Capital Budgeting",
+      "recall": "Rebuild free cash flow from EBIT and explain the sign of each working-capital adjustment."
+    },
+    {
+      "id": "real-options",
+      "title": "Real Options",
+      "recall": "Identify the information that makes waiting valuable before an irreversible decision."
+    },
+    {
+      "id": "valuation-apv",
+      "title": "Business Valuation and APV",
+      "recall": "Reconcile operating value and financing side effects under APV without double counting a tax shield."
+    },
+    {
+      "id": "takeovers",
+      "title": "Takeovers and M&A",
+      "recall": "Separate the acquisition premium from the value of synergy and trace who captures each."
+    },
+    {
+      "id": "restructuring",
+      "title": "Corporate Restructuring and LBOs",
+      "recall": "Trace operating improvements and debt repayment separately in an equity exit calculation."
+    },
+    {
+      "id": "distress-risk",
+      "title": "Corporate Distress and Risk Management",
+      "recall": "Explain how two financing choices can change expected distress costs for identical operating assets."
+    },
+    {
+      "id": "risk-management",
+      "title": "Risk Management and Hedging",
+      "recall": "Specify the exposure, hedge horizon and residual risk before selecting a hedge ratio."
+    }
+  ],
+  "edition": "starter"
+}

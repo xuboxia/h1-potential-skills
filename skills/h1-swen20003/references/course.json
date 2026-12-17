@@ -1,0 +1,43 @@
+{
+  "code": "SWEN20003",
+  "title": "Object-Oriented Software Development",
+  "focus": "Predict Java behaviour before running code. Separate compile-time types, runtime dispatch and object identity. Use a diagram for design questions and a minimal failing example for errors.",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "Java fundamentals",
+      "recall": "In Java, compare double x = 5 / 2; with double y = 5 / 2.0; Give both values and identify when conversion occurs."
+    },
+    {
+      "id": "T02",
+      "title": "Classes, objects and encapsulation",
+      "recall": "Identify a class invariant and show how an exposed mutable field could break it."
+    },
+    {
+      "id": "T03",
+      "title": "Inheritance and polymorphism",
+      "recall": "Distinguish compile-time method selection from runtime dispatch in an inheritance example."
+    },
+    {
+      "id": "T04",
+      "title": "JavaFX and event handling",
+      "recall": "Trace a user event from its JavaFX source through a handler to a visible state change."
+    },
+    {
+      "id": "T05",
+      "title": "Arrays, strings and wrappers",
+      "recall": "Predict what changes when an array reference is copied and contrast it with an immutable string."
+    },
+    {
+      "id": "T06",
+      "title": "Git and version control",
+      "recall": "Explain which content would be committed after editing a file both before and after staging."
+    },
+    {
+      "id": "T14",
+      "title": "Exceptions and error handling",
+      "recall": "Trace exception propagation through a try, catch and finally block and identify the first matching handler."
+    }
+  ],
+  "edition": "starter"
+}

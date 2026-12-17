@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · ECON20005 · Competition and Strategy"
+  short_description: "Study ECON20005 and resume your review queue"
+  default_prompt: "Use $h1-econ20005 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

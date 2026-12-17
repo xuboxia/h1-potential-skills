@@ -1,0 +1,227 @@
+{
+  "zh-Hans": {
+    "title": "公司财务决策",
+    "topics": {
+      "payout-franking": {
+        "title": "股东分配、股息税收抵免与配股",
+        "recall": "说明分配给股东的金额与分配后公司剩余价值的关系，并指出谁能使用股息税收抵免（franking credits）。"
+      },
+      "leases-raising": {
+        "title": "租赁与类债务融资",
+        "recall": "在同一条税后现金流时间线上，比较租赁与借款购买两种方案。"
+      },
+      "wacc-capital": {
+        "title": "加权平均资本成本（WACC）与资本结构",
+        "recall": "说明如何从经营风险出发，确定目标杠杆水平下的项目折现率。"
+      },
+      "advanced-budgeting": {
+        "title": "进阶资本预算",
+        "recall": "从息税前利润（EBIT）推算自由现金流，并解释每项营运资本调整的正负号。"
+      },
+      "real-options": {
+        "title": "实物期权",
+        "recall": "在作出不可逆决策之前，指出哪些新信息会让等待具有价值。"
+      },
+      "valuation-apv": {
+        "title": "企业估值与调整现值法（APV）",
+        "recall": "用 APV 将经营价值与融资的附加效应合并，说明如何避免重复计入税盾。"
+      },
+      "takeovers": {
+        "title": "收购与兼并",
+        "recall": "区分收购溢价和协同效应的价值，并说明各方分别获得多少。"
+      },
+      "restructuring": {
+        "title": "公司重组与杠杆收购（LBO）",
+        "recall": "计算退出时的股权价值，分别分析经营改善与偿还债务的影响。"
+      },
+      "distress-risk": {
+        "title": "财务困境与风险管理",
+        "recall": "在经营资产相同的前提下，解释两种融资选择为何会产生不同的预期财务困境成本。"
+      },
+      "risk-management": {
+        "title": "风险管理与套期保值",
+        "recall": "先明确风险敞口、套期保值期限与剩余风险，再选择套期保值比率。"
+      }
+    }
+  },
+  "ja": {
+    "title": "企業の財務意思決定",
+    "topics": {
+      "payout-franking": {
+        "title": "株主還元、フランキング制度、株主割当増資",
+        "recall": "株主への還元額と企業に残る価値の関係を説明し、誰がフランキング・クレジットを利用できるかを示してください。"
+      },
+      "leases-raising": {
+        "title": "リースと負債に準じる資金調達",
+        "recall": "税引後のキャッシュフローを同じ時間軸に並べ、リースと借入による購入を比較してください。"
+      },
+      "wacc-capital": {
+        "title": "加重平均資本コスト（WACC）と資本構成",
+        "recall": "事業リスクを出発点として、目標レバレッジの下でのプロジェクトの割引率をどう求めるか説明してください。"
+      },
+      "advanced-budgeting": {
+        "title": "資本予算の応用",
+        "recall": "利払前税引前利益（EBIT）からフリーキャッシュフローを求め、運転資本に関する各調整項目の符号を説明してください。"
+      },
+      "real-options": {
+        "title": "リアルオプション",
+        "recall": "後戻りできない意思決定を前に、どのような情報が得られるなら待つことに価値が生じるかを示してください。"
+      },
+      "valuation-apv": {
+        "title": "企業価値評価と調整現在価値法（APV）",
+        "recall": "APV 法で事業価値と資金調達に伴う効果を合算し、節税効果を二重に計上しない方法を説明してください。"
+      },
+      "takeovers": {
+        "title": "企業買収と M&A",
+        "recall": "買収プレミアムとシナジーの価値を区別し、それぞれが誰に帰属するかをたどってください。"
+      },
+      "restructuring": {
+        "title": "企業再編とレバレッジド・バイアウト（LBO）",
+        "recall": "投資回収時の株式価値を計算し、事業改善と債務返済の影響を別々に示してください。"
+      },
+      "distress-risk": {
+        "title": "財務危機とリスク管理",
+        "recall": "事業資産が同じでも、2つの資金調達方法で財務危機に伴う期待費用が変わり得る理由を説明してください。"
+      },
+      "risk-management": {
+        "title": "リスク管理とヘッジ",
+        "recall": "ヘッジ比率を決める前に、リスクにさらされる金額や数量、ヘッジ期間、残余リスクを明示してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Decisiones financieras de la empresa",
+    "topics": {
+      "payout-franking": {
+        "title": "Distribuciones, créditos fiscales por dividendos y ampliaciones con derechos de suscripción",
+        "recall": "Relaciona el importe distribuido con el valor que conserva la empresa e indica quién puede aprovechar los créditos fiscales australianos por dividendos."
+      },
+      "leases-raising": {
+        "title": "Arrendamientos y financiación asimilable a deuda",
+        "recall": "Compara el arrendamiento con la compra financiada mediante un préstamo situando los flujos después de impuestos en una misma línea temporal."
+      },
+      "wacc-capital": {
+        "title": "WACC y estructura de capital",
+        "recall": "Explica cómo pasar del riesgo del negocio a la tasa de descuento del proyecto con el apalancamiento objetivo."
+      },
+      "advanced-budgeting": {
+        "title": "Evaluación avanzada de inversiones",
+        "recall": "Reconstruye el flujo de caja libre a partir del EBIT y justifica el signo de cada ajuste del capital circulante."
+      },
+      "real-options": {
+        "title": "Opciones reales",
+        "recall": "Identifica qué información futura da valor a esperar antes de tomar una decisión irreversible."
+      },
+      "valuation-apv": {
+        "title": "Valoración de empresas y valor presente ajustado (APV)",
+        "recall": "Combina el valor operativo con los efectos de la financiación en el APV sin contar dos veces el ahorro fiscal."
+      },
+      "takeovers": {
+        "title": "Tomas de control, fusiones y adquisiciones",
+        "recall": "Distingue la prima de adquisición del valor de las sinergias y determina qué parte se queda con cada importe."
+      },
+      "restructuring": {
+        "title": "Reestructuración empresarial y adquisiciones apalancadas (LBO)",
+        "recall": "Al calcular el valor del capital propio a la salida, separa el efecto de las mejoras operativas del de la amortización de deuda."
+      },
+      "distress-risk": {
+        "title": "Dificultades financieras y gestión del riesgo",
+        "recall": "Explica cómo dos formas de financiar los mismos activos operativos pueden generar distintos costes esperados de dificultades financieras."
+      },
+      "risk-management": {
+        "title": "Gestión del riesgo y cobertura",
+        "recall": "Define la exposición, el plazo de cobertura y el riesgo residual antes de elegir la proporción que vas a cubrir."
+      }
+    }
+  },
+  "ko": {
+    "title": "기업의 재무 의사결정",
+    "topics": {
+      "payout-franking": {
+        "title": "주주환원, 배당세액공제와 주주배정 유상증자",
+        "recall": "주주에게 지급한 금액과 기업에 남은 가치를 대조하고, 호주 배당세액공제(franking credits)를 누가 이용할 수 있는지 설명해 보세요."
+      },
+      "leases-raising": {
+        "title": "리스와 부채성 자금 조달",
+        "recall": "리스와 차입을 통한 매입의 세후 현금흐름을 같은 시간축에 놓고 비교해 보세요."
+      },
+      "wacc-capital": {
+        "title": "가중평균자본비용(WACC)과 자본구조",
+        "recall": "사업위험에서 출발해 목표 부채비율을 반영한 투자안의 할인율을 구하는 과정을 설명해 보세요."
+      },
+      "advanced-budgeting": {
+        "title": "자본예산 심화",
+        "recall": "이자·법인세 차감 전 이익(EBIT)에서 잉여현금흐름을 계산하고, 운전자본 조정 항목마다 부호가 달라지는 이유를 설명해 보세요."
+      },
+      "real-options": {
+        "title": "실물옵션",
+        "recall": "되돌리기 어려운 결정을 앞두고 어떤 정보를 새로 얻을 수 있을 때 기다리는 것이 가치가 있는지 밝혀 보세요."
+      },
+      "valuation-apv": {
+        "title": "기업가치 평가와 조정현재가치(APV)",
+        "recall": "APV 방식으로 영업가치와 자금 조달의 부수 효과를 합산할 때 절세 효과가 중복되지 않는지 확인해 보세요."
+      },
+      "takeovers": {
+        "title": "기업인수와 인수합병(M&A)",
+        "recall": "인수 프리미엄과 시너지 가치를 구분하고 각각의 이익이 누구에게 돌아가는지 추적해 보세요."
+      },
+      "restructuring": {
+        "title": "기업 구조조정과 차입매수(LBO)",
+        "recall": "투자 회수 시점의 지분가치를 계산할 때 영업 개선과 부채 상환의 영향을 따로 추적해 보세요."
+      },
+      "distress-risk": {
+        "title": "기업의 재무곤경과 위험관리",
+        "recall": "영업자산이 같아도 자금 조달 방식에 따라 기대 재무곤경비용이 달라지는 이유를 두 가지 방식으로 비교해 보세요."
+      },
+      "risk-management": {
+        "title": "위험관리와 헤지",
+        "recall": "헤지비율을 정하기 전에 위험 노출의 종류와 규모, 헤지 기간, 남는 위험을 명시해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "公司財務決策",
+    "topics": {
+      "payout-franking": {
+        "title": "股東分配、股息稅收抵免與配股",
+        "recall": "說明分配給股東的金額與分配後公司剩餘價值的關係，並指出誰能使用股息稅收抵免（franking credits）。"
+      },
+      "leases-raising": {
+        "title": "租賃與類債務融資",
+        "recall": "在同一條稅後現金流時間線上，比較租賃與借款購買兩種方案。"
+      },
+      "wacc-capital": {
+        "title": "加權平均資本成本（WACC）與資本結構",
+        "recall": "說明如何從經營風險出發，確定目標槓桿水平下的項目折現率。"
+      },
+      "advanced-budgeting": {
+        "title": "進階資本預算",
+        "recall": "從息稅前利潤（EBIT）推算自由現金流，並解釋每項營運資本調整的正負號。"
+      },
+      "real-options": {
+        "title": "實物期權",
+        "recall": "在作出不可逆決策之前，指出哪些新信息會讓等待具有價值。"
+      },
+      "valuation-apv": {
+        "title": "企業估值與調整現值法（APV）",
+        "recall": "用 APV 將經營價值與融資的附加效應合併，說明如何避免重復計入稅盾。"
+      },
+      "takeovers": {
+        "title": "收購與兼並",
+        "recall": "區分收購溢價和協同效應的價值，並說明各方分別獲得多少。"
+      },
+      "restructuring": {
+        "title": "公司重組與槓桿收購（LBO）",
+        "recall": "計算退出時的股權價值，分別分析經營改善與償還債務的影響。"
+      },
+      "distress-risk": {
+        "title": "財務困境與風險管理",
+        "recall": "在經營資產相同的前提下，解釋兩種融資選擇為何會產生不同的預期財務困境成本。"
+      },
+      "risk-management": {
+        "title": "風險管理與套期保值",
+        "recall": "先明確風險敞口、套期保值期限與剩餘風險，再選擇套期保值比率。"
+      }
+    }
+  }
+}

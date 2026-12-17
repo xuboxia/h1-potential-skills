@@ -1,0 +1,227 @@
+{
+  "zh-Hans": {
+    "title": "衍生证券",
+    "topics": {
+      "D01": {
+        "title": "期货交易机制",
+        "recall": "期货价格变动后，判断多头头寸每日结算的盈亏方向。"
+      },
+      "D02": {
+        "title": "期货套期保值",
+        "recall": "先确定现货风险敞口并选择套期保值方向，再计算所需合约数量。"
+      },
+      "D03": {
+        "title": "期货与远期定价",
+        "recall": "在标的资产收益已知时，构造买入现货并持有至到期的套利交易，确定远期价格。"
+      },
+      "D04": {
+        "title": "期权性质与交易策略",
+        "recall": "将初始权利金计入后，比较期权组合的到期收益与实际利润。"
+      },
+      "D05": {
+        "title": "二叉树模型 I",
+        "recall": "写出复制组合在到期时两种状态下的价值，并求出对冲比率。"
+      },
+      "D06": {
+        "title": "二叉树模型 II 与美式期权",
+        "recall": "在二叉树的一个节点比较继续持有与立即行权的价值，再向前一个时点倒推。"
+      },
+      "D07": {
+        "title": "布莱克–斯科尔斯–默顿模型与期货期权",
+        "recall": "比较股票期权和期货期权的定价，说明标的价格和持有成本的输入项有哪些变化。"
+      },
+      "D08": {
+        "title": "股利与期权估值",
+        "recall": "在时间线上标出股利支付时点，并区分离散股利支付与连续股息率。"
+      },
+      "D09": {
+        "title": "希腊字母与 Delta 对冲",
+        "recall": "说明 Delta 的单位，再根据期权头寸的方向与规模，判断需要多少股股票来实现 Delta 中性。"
+      },
+      "D10": {
+        "title": "互换",
+        "recall": "从交易一方的角度，画出互换合约固定端与浮动端的现金流。"
+      }
+    }
+  },
+  "ja": {
+    "title": "デリバティブ（金融派生商品）",
+    "topics": {
+      "D01": {
+        "title": "先物取引の仕組み",
+        "recall": "先物価格が変動した後、買い建てたポジションの日々の値洗いで差金の受け取りと支払いのどちらが生じるかを判断してください。"
+      },
+      "D02": {
+        "title": "先物によるヘッジ",
+        "recall": "現物のリスク・エクスポージャーを特定してヘッジの売買方向を決めてから、必要な契約枚数を求めてください。"
+      },
+      "D03": {
+        "title": "先物と先渡しの価格決定",
+        "recall": "原資産から得られる収入が既知の場合に、先渡価格を決定するキャッシュ・アンド・キャリー取引を組み立ててください。"
+      },
+      "D04": {
+        "title": "オプションの性質と取引戦略",
+        "recall": "オプションの組み合わせによるペイオフと、当初のプレミアムを含めた損益を比較してください。"
+      },
+      "D05": {
+        "title": "二項モデル I",
+        "recall": "複製ポートフォリオの満期時の価値を2つの状態について書き出し、ヘッジ比率を求めてください。"
+      },
+      "D06": {
+        "title": "二項モデル II とアメリカン・オプション",
+        "recall": "二項ツリーの各節点で継続価値と即時行使価値を比較してから、1期前にさかのぼってください。"
+      },
+      "D07": {
+        "title": "ブラック＝ショールズ＝マートンモデルと先物オプション",
+        "recall": "株式オプションと先物オプションを比較し、原資産価格と保有コストに関する入力値がどう変わるかを説明してください。"
+      },
+      "D08": {
+        "title": "配当とオプション評価",
+        "recall": "配当の支払時点を時間軸に記入し、個別の配当支払いと連続配当利回りを区別してください。"
+      },
+      "D09": {
+        "title": "グリークスとデルタヘッジ",
+        "recall": "デルタの単位を示し、オプションの売り買いの方向と数量を考慮して、デルタを中立にするための株数を求めてください。"
+      },
+      "D10": {
+        "title": "スワップ",
+        "recall": "スワップの一方の当事者の立場から、固定金利側と変動金利側のキャッシュフローを図示してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Instrumentos financieros derivados",
+    "topics": {
+      "D01": {
+        "title": "Funcionamiento de los futuros",
+        "recall": "Determina el signo de la liquidación diaria de una posición larga en futuros tras una variación del precio."
+      },
+      "D02": {
+        "title": "Cobertura con futuros",
+        "recall": "Identifica la exposición en el mercado al contado y elige el sentido de la cobertura antes de calcular el número de contratos."
+      },
+      "D03": {
+        "title": "Valoración de futuros y contratos a plazo",
+        "recall": "Construye las operaciones de compra al contado y venta a plazo que fijan el precio a plazo de un activo con ingresos conocidos."
+      },
+      "D04": {
+        "title": "Propiedades de las opciones y estrategias de negociación",
+        "recall": "Compara el pago al vencimiento de una cartera de opciones con su beneficio una vez incluida la prima inicial."
+      },
+      "D05": {
+        "title": "Modelo binomial I",
+        "recall": "Reconstruye los dos valores finales de una cartera de réplica y calcula su ratio de cobertura."
+      },
+      "D06": {
+        "title": "Modelo binomial II y opciones americanas",
+        "recall": "En cada nodo del árbol, compara el valor de continuar con el de ejercer de inmediato antes de retroceder al nodo anterior."
+      },
+      "D07": {
+        "title": "Black-Scholes-Merton y opciones sobre futuros",
+        "recall": "Explica qué precio del subyacente y qué componentes del coste de mantenimiento cambian al pasar de una opción sobre acciones a una opción sobre futuros."
+      },
+      "D08": {
+        "title": "Dividendos y valoración de opciones",
+        "recall": "Sitúa los dividendos en el tiempo y distingue un pago discreto de una rentabilidad por dividendo continua."
+      },
+      "D09": {
+        "title": "Griegas y cobertura delta",
+        "recall": "Indica las unidades de la delta y calcula cuántas acciones neutralizan una posición en opciones teniendo en cuenta su signo."
+      },
+      "D10": {
+        "title": "Permutas financieras (swaps)",
+        "recall": "Dibuja los flujos de la parte fija y de la parte variable de un swap desde el punto de vista de una de las contrapartes."
+      }
+    }
+  },
+  "ko": {
+    "title": "파생증권",
+    "topics": {
+      "D01": {
+        "title": "선물거래의 원리",
+        "recall": "가격이 변한 뒤 선물 매수 포지션의 일일정산 금액이 양수인지 음수인지 판단해 보세요."
+      },
+      "D02": {
+        "title": "선물을 이용한 헤지",
+        "recall": "현물 포지션의 위험 노출을 파악하고 헤지 방향을 정한 뒤 필요한 선물 계약 수를 계산해 보세요."
+      },
+      "D03": {
+        "title": "선물·선도 가격결정",
+        "recall": "기초자산에서 발생할 소득이 알려져 있을 때 선도가격을 결정하는 현물 매수·선도 매도 차익거래를 구성해 보세요."
+      },
+      "D04": {
+        "title": "옵션의 특성과 거래전략",
+        "recall": "옵션 포트폴리오의 만기 지급액과 최초 프리미엄을 반영한 손익을 비교해 보세요."
+      },
+      "D05": {
+        "title": "이항모형 I",
+        "recall": "복제 포트폴리오의 상승 및 하락 시 만기가치를 각각 구하고 헤지비율을 계산해 보세요."
+      },
+      "D06": {
+        "title": "이항모형 II와 미국형 옵션",
+        "recall": "이항트리의 한 마디에서 계속 보유할 가치와 즉시 행사할 가치를 비교한 뒤 이전 마디로 거슬러 올라가 보세요."
+      },
+      "D07": {
+        "title": "블랙–숄즈–머튼 모형과 선물옵션",
+        "recall": "주식옵션과 선물옵션을 평가할 때 기초자산 가격과 보유비용에 관한 입력값이 어떻게 달라지는지 설명해 보세요."
+      },
+      "D08": {
+        "title": "배당과 옵션 가치평가",
+        "recall": "시간축에 배당을 표시하고 특정 시점에 지급되는 배당금과 연속배당수익률을 구분해 보세요."
+      },
+      "D09": {
+        "title": "옵션 민감도와 델타 헤지",
+        "recall": "델타의 단위를 밝히고, 옵션의 매수·매도 방향과 수량을 반영해 델타 중립에 필요한 주식 수를 구해 보세요."
+      },
+      "D10": {
+        "title": "스왑",
+        "recall": "스왑 거래 당사자 한쪽의 관점에서 고정금리와 변동금리 현금흐름을 각각 그려 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "衍生證券",
+    "topics": {
+      "D01": {
+        "title": "期貨交易機制",
+        "recall": "期貨價格變動後，判斷多頭頭寸每日結算的盈虧方向。"
+      },
+      "D02": {
+        "title": "期貨套期保值",
+        "recall": "先確定現貨風險敞口並選擇套期保值方向，再計算所需合約數量。"
+      },
+      "D03": {
+        "title": "期貨與遠期定價",
+        "recall": "在標的資產收益已知時，構造買入現貨並持有至到期的套利交易，確定遠期價格。"
+      },
+      "D04": {
+        "title": "期權性質與交易策略",
+        "recall": "將初始權利金計入後，比較期權組合的到期收益與實際利潤。"
+      },
+      "D05": {
+        "title": "二叉樹模型 I",
+        "recall": "寫出複製組合在到期時兩種狀態下的價值，並求出對衝比率。"
+      },
+      "D06": {
+        "title": "二叉樹模型 II 與美式期權",
+        "recall": "在二叉樹的一個節點比較繼續持有與立即行權的價值，再向前一個時點倒推。"
+      },
+      "D07": {
+        "title": "布萊克–斯科爾斯–默頓模型與期貨期權",
+        "recall": "比較股票期權和期貨期權的定價，說明標的價格和持有成本的輸入項有哪些變化。"
+      },
+      "D08": {
+        "title": "股利與期權估值",
+        "recall": "在時間線上標出股利支付時點，並區分離散股利支付與連續股息率。"
+      },
+      "D09": {
+        "title": "希臘字母與 Delta 對衝",
+        "recall": "說明 Delta 的單位，再根據期權頭寸的方向與規模，判斷需要多少股股票來實現 Delta 中性。"
+      },
+      "D10": {
+        "title": "互換",
+        "recall": "從交易一方的角度，畫出互換合約固定端與浮動端的現金流。"
+      }
+    }
+  }
+}

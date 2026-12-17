@@ -1,0 +1,58 @@
+{
+  "code": "FNCE30007",
+  "title": "Derivative Securities",
+  "focus": "Fix the underlying exposure and the long or short sign first. Label the payoff date, units and hedge size. Reconcile profit with payoff and financing.",
+  "topics": [
+    {
+      "id": "D01",
+      "title": "Futures Mechanics",
+      "recall": "Trace the sign of daily settlement for a long futures position after a price move."
+    },
+    {
+      "id": "D02",
+      "title": "Futures Hedging",
+      "recall": "Identify the cash exposure and choose a hedge direction before calculating contract count."
+    },
+    {
+      "id": "D03",
+      "title": "Futures and Forward Pricing",
+      "recall": "Build the cash-and-carry trades that pin down a forward price with known income."
+    },
+    {
+      "id": "D04",
+      "title": "Option Properties and Trading Strategies",
+      "recall": "Compare an option portfolio's payoff with its profit after including the initial premium."
+    },
+    {
+      "id": "D05",
+      "title": "Binomial Model I",
+      "recall": "Reconstruct the two terminal values of a replicating portfolio and solve for its hedge ratio."
+    },
+    {
+      "id": "D06",
+      "title": "Binomial Model II and American Options",
+      "recall": "At a tree node compare continuation value with immediate exercise before stepping backwards."
+    },
+    {
+      "id": "D07",
+      "title": "Black-Scholes-Merton and Options on Futures",
+      "recall": "Explain which underlying price and carry inputs change between a stock option and a futures option."
+    },
+    {
+      "id": "D08",
+      "title": "Dividends and Option Valuation",
+      "recall": "Place dividends on the timeline and distinguish a discrete payment from a continuous yield."
+    },
+    {
+      "id": "D09",
+      "title": "Greeks and Delta Hedging",
+      "recall": "State the units of delta and decide how many shares neutralise a signed option position."
+    },
+    {
+      "id": "D10",
+      "title": "Swaps",
+      "recall": "Draw both fixed and floating legs of a swap from one counterparty's perspective."
+    }
+  ],
+  "edition": "starter"
+}

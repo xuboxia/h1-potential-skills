@@ -1,0 +1,43 @@
+{
+  "code": "MAST20035",
+  "title": "Operations Research",
+  "focus": "Move from variables and feasible sets to algorithms and optimality evidence. Keep dual signs and network flow conventions consistent. Never transfer historical frequencies from MAST20018.",
+  "topics": [
+    {
+      "id": "foundations",
+      "title": "Modelling Foundations",
+      "recall": "Choose variables with units and translate one verbal restriction into a feasibility condition."
+    },
+    {
+      "id": "geometry",
+      "title": "Geometry and Algebra",
+      "recall": "Connect a basic feasible solution to a vertex and explain what degeneracy changes."
+    },
+    {
+      "id": "algorithm",
+      "title": "Solution Algorithms",
+      "recall": "Justify a pivot using feasibility and improvement, then check the stopping criterion."
+    },
+    {
+      "id": "interpretation",
+      "title": "Duality and Sensitivity",
+      "recall": "Construct the dual of one constraint and interpret complementary slackness at a candidate optimum."
+    },
+    {
+      "id": "graph-colouring",
+      "title": "Graph Colouring",
+      "recall": "Use a clique lower bound and a feasible colouring to justify an optimal colour count."
+    },
+    {
+      "id": "matching",
+      "title": "Matching and Scheduling",
+      "recall": "Turn a scheduling restriction into a matching constraint and check whether all required nodes can be assigned."
+    },
+    {
+      "id": "network-lp",
+      "title": "Network Linear Programming",
+      "recall": "Write a signed flow balance at a source, a transit node and a sink."
+    }
+  ],
+  "edition": "starter"
+}

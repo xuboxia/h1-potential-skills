@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · SWEN20003 · Object-Oriented Software Development"
+  short_description: "Study SWEN20003 and resume your review queue"
+  default_prompt: "Use $h1-swen20003 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

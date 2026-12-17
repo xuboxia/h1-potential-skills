@@ -1,0 +1,247 @@
+{
+  "zh-Hans": {
+    "title": "金融学原理",
+    "topics": {
+      "T01": {
+        "title": "金融基础与金融数学 I",
+        "recall": "画出现金流时间线，并说明一个付款周期应使用什么利率。"
+      },
+      "T02": {
+        "title": "金融数学 II",
+        "recall": "在时间线上把付款时点平移一期，比较普通年金与先付年金。"
+      },
+      "T03": {
+        "title": "债务融资",
+        "recall": "解释固定票息债券的到期收益率低于票面利率时，为什么价格会高于面值。"
+      },
+      "T04": {
+        "title": "股权",
+        "recall": "区分明确预测期内的最后一笔股利与计算终值时使用的第一笔股利。"
+      },
+      "T05": {
+        "title": "投资组合理论与资产定价 I",
+        "recall": "说明协方差项如何影响两项资产构成的投资组合的方差。"
+      },
+      "T06": {
+        "title": "投资组合理论与资产定价 II",
+        "recall": "解释为什么按总波动率和市场贝塔系数（β）衡量风险时，同一组资产的排序可能不同。"
+      },
+      "T07": {
+        "title": "资本预算 I",
+        "recall": "在一个项目中辨别机会成本、沉没成本和增量现金流。"
+      },
+      "T08": {
+        "title": "资本预算 II 与加权平均资本成本（WACC）",
+        "recall": "为项目现金流选择匹配的折现率，并举出一个不宜使用公司 WACC 的情形。"
+      },
+      "T09": {
+        "title": "资本结构与分配政策 I",
+        "recall": "先说明税收假设，再分析杠杆如何改变各方对经营现金流的索取权。"
+      },
+      "T10": {
+        "title": "资本结构与分配政策 II",
+        "recall": "在投资政策不变的前提下比较两种向股东分配资金的方式，并说明所用的税收假设。"
+      },
+      "T11": {
+        "title": "期权入门",
+        "recall": "分别画出买入看涨期权的到期收益图与利润图，标明二者的差异。"
+      }
+    }
+  },
+  "ja": {
+    "title": "ファイナンス原論",
+    "topics": {
+      "T01": {
+        "title": "ファイナンスの基礎と金融数学 I",
+        "recall": "キャッシュフローを時間軸に沿って図示し、支払間隔1期分にどの利率を使うかを説明してください。"
+      },
+      "T02": {
+        "title": "金融数学 II",
+        "recall": "支払時点を1期ずらして、期末払いの年金と期首払いの年金を比較してください。"
+      },
+      "T03": {
+        "title": "負債",
+        "recall": "固定利付債の利回りが表面利率を下回ると、債券価格が額面を上回る理由を説明してください。"
+      },
+      "T04": {
+        "title": "株式",
+        "recall": "明示的な予測期間の最後の配当と、継続価値の計算に用いる最初の配当を区別してください。"
+      },
+      "T05": {
+        "title": "ポートフォリオ理論と資産価格評価 I",
+        "recall": "2資産からなるポートフォリオの分散に共分散の項がどう影響するかを示してください。"
+      },
+      "T06": {
+        "title": "ポートフォリオ理論と資産価格評価 II",
+        "recall": "同じ資産の組み合わせでも、トータル・ボラティリティと市場ベータで順位が異なり得る理由を説明してください。"
+      },
+      "T07": {
+        "title": "資本予算 I",
+        "recall": "あるプロジェクトについて、機会費用、埋没費用、増分キャッシュフローを区別してください。"
+      },
+      "T08": {
+        "title": "資本予算 II と加重平均資本コスト（WACC）",
+        "recall": "プロジェクトのキャッシュフローに合う割引率を選び、全社の WACC が適さない例を1つ挙げてください。"
+      },
+      "T09": {
+        "title": "資本構成と株主還元政策 I",
+        "recall": "税制に関する仮定を明示した上で、レバレッジが営業キャッシュフローに対する各当事者の請求権をどう変えるかをたどってください。"
+      },
+      "T10": {
+        "title": "資本構成と株主還元政策 II",
+        "recall": "投資方針を一定に保ち、税制に関する仮定を明示して、2つの株主還元方法を比較してください。"
+      },
+      "T11": {
+        "title": "オプション入門",
+        "recall": "コールオプションを買った場合のペイオフと損益を図示し、両者の違いを図に書き込んでください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Principios de finanzas",
+    "topics": {
+      "T01": {
+        "title": "Fundamentos de finanzas y matemáticas financieras I",
+        "recall": "Dibuja una línea temporal de los flujos de caja y explica qué tipo de interés corresponde a cada periodo de pago."
+      },
+      "T02": {
+        "title": "Matemáticas financieras II",
+        "recall": "Compara una renta vencida con una anticipada desplazando los pagos un periodo en la línea temporal."
+      },
+      "T03": {
+        "title": "Deuda",
+        "recall": "Explica por qué un bono de cupón fijo cotiza por encima de la par cuando su rentabilidad al vencimiento cae por debajo del tipo del cupón."
+      },
+      "T04": {
+        "title": "Acciones",
+        "recall": "Distingue el último dividendo del periodo de previsión explícita del primero que se usa para calcular el valor terminal."
+      },
+      "T05": {
+        "title": "Teoría de carteras y valoración de activos I",
+        "recall": "Muestra cómo afecta el término de covarianza a la varianza de una cartera de dos activos."
+      },
+      "T06": {
+        "title": "Teoría de carteras y valoración de activos II",
+        "recall": "Explica por qué la volatilidad total y la beta de mercado pueden ordenar los mismos activos de manera distinta."
+      },
+      "T07": {
+        "title": "Evaluación de proyectos de inversión I",
+        "recall": "Distingue en un proyecto un coste de oportunidad, un coste hundido y un flujo de caja incremental."
+      },
+      "T08": {
+        "title": "Evaluación de proyectos de inversión II y WACC",
+        "recall": "Elige una tasa de descuento coherente con los flujos del proyecto e indica cuándo sería inadecuado usar el coste medio ponderado del capital (WACC) de la empresa."
+      },
+      "T09": {
+        "title": "Estructura de capital y política de distribución I",
+        "recall": "Indica qué tratamiento fiscal supones y explica cómo afecta el apalancamiento al reparto del flujo de caja operativo entre acreedores y accionistas."
+      },
+      "T10": {
+        "title": "Estructura de capital y política de distribución II",
+        "recall": "Compara dos formas de remunerar a los accionistas manteniendo fija la política de inversión y explicitando los supuestos fiscales."
+      },
+      "T11": {
+        "title": "Introducción a las opciones",
+        "recall": "Dibuja el pago al vencimiento y el beneficio de una posición larga en una opción de compra e indica en qué difieren."
+      }
+    }
+  },
+  "ko": {
+    "title": "재무관리 원론",
+    "topics": {
+      "T01": {
+        "title": "재무관리 기초와 금융수학 I",
+        "recall": "현금흐름을 시간축에 표시하고 한 지급 기간에 적용할 이자율을 설명해 보세요."
+      },
+      "T02": {
+        "title": "금융수학 II",
+        "recall": "지급 시점을 한 기간 옮겨 보면서 기말급 연금과 기초급 연금을 비교해 보세요."
+      },
+      "T03": {
+        "title": "부채와 채권",
+        "recall": "고정금리채의 만기수익률이 표면금리보다 낮아지면 채권 가격이 액면가를 웃도는 이유를 설명해 보세요."
+      },
+      "T04": {
+        "title": "주식",
+        "recall": "개별적으로 예측한 마지막 배당금과 잔존가치 계산에 쓰는 첫 배당금을 구분해 보세요."
+      },
+      "T05": {
+        "title": "포트폴리오 이론과 자산가격 결정 I",
+        "recall": "두 자산으로 구성된 포트폴리오의 분산이 공분산 항에 따라 어떻게 달라지는지 보여 주세요."
+      },
+      "T06": {
+        "title": "포트폴리오 이론과 자산가격 결정 II",
+        "recall": "같은 자산을 전체 변동성과 시장 베타로 각각 평가할 때 위험 순위가 달라질 수 있는 이유를 설명해 보세요."
+      },
+      "T07": {
+        "title": "자본예산 I",
+        "recall": "투자안에서 기회비용, 매몰비용과 증분현금흐름을 구분해 보세요."
+      },
+      "T08": {
+        "title": "자본예산 II와 가중평균자본비용(WACC)",
+        "recall": "투자안의 현금흐름에 맞는 할인율을 고르고, 기업 전체의 WACC를 적용하기에 적절하지 않은 사례를 들어 보세요."
+      },
+      "T09": {
+        "title": "자본구조와 주주환원정책 I",
+        "recall": "세금에 관한 가정을 밝히고, 레버리지에 따라 영업현금흐름이 채권자와 주주에게 어떻게 배분되는지 추적해 보세요."
+      },
+      "T10": {
+        "title": "자본구조와 주주환원정책 II",
+        "recall": "투자정책을 고정하고 세금에 관한 가정을 명시한 뒤 두 가지 주주환원 방식을 비교해 보세요."
+      },
+      "T11": {
+        "title": "옵션 입문",
+        "recall": "콜옵션 매수자의 만기 지급액과 손익을 그래프로 나타내고 둘의 차이를 표시해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "金融學原理",
+    "topics": {
+      "T01": {
+        "title": "金融基礎與金融數學 I",
+        "recall": "畫出現金流時間線，並說明一個付款週期應使用什麼利率。"
+      },
+      "T02": {
+        "title": "金融數學 II",
+        "recall": "在時間線上把付款時點平移一期，比較普通年金與先付年金。"
+      },
+      "T03": {
+        "title": "債務融資",
+        "recall": "解釋固定票息債券的到期收益率低於票面利率時，為什麼價格會高於面值。"
+      },
+      "T04": {
+        "title": "股權",
+        "recall": "區分明確預測期內的最後一筆股利與計算終值時使用的第一筆股利。"
+      },
+      "T05": {
+        "title": "投資組合理論與資產定價 I",
+        "recall": "說明協方差項如何影響兩項資產構成的投資組合的方差。"
+      },
+      "T06": {
+        "title": "投資組合理論與資產定價 II",
+        "recall": "解釋為什麼按總波動率和市場貝塔系數（β）衡量風險時，同一組資產的排序可能不同。"
+      },
+      "T07": {
+        "title": "資本預算 I",
+        "recall": "在一個項目中辨別機會成本、沈沒成本和增量現金流。"
+      },
+      "T08": {
+        "title": "資本預算 II 與加權平均資本成本（WACC）",
+        "recall": "為項目現金流選擇匹配的折現率，並舉出一個不宜使用公司 WACC 的情形。"
+      },
+      "T09": {
+        "title": "資本結構與分配政策 I",
+        "recall": "先說明稅收假設，再分析槓桿如何改變各方對經營現金流的索取權。"
+      },
+      "T10": {
+        "title": "資本結構與分配政策 II",
+        "recall": "在投資政策不變的前提下比較兩種向股東分配資金的方式，並說明所用的稅收假設。"
+      },
+      "T11": {
+        "title": "期權入門",
+        "recall": "分別畫出買入看漲期權的到期收益圖與利潤圖，標明二者的差異。"
+      }
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "zh-Hans": {
+    "title": "运筹学",
+    "topics": {
+      "foundations": {
+        "title": "建模基础",
+        "recall": "选择变量并注明单位，把一条文字限制转化为可行性条件。"
+      },
+      "geometry": {
+        "title": "几何与代数",
+        "recall": "说明基本可行解与顶点的对应关系，并解释退化会带来什么变化。"
+      },
+      "algorithm": {
+        "title": "求解算法",
+        "recall": "从保持可行性与改善目标值两方面说明换基的依据，再检查停止条件。"
+      },
+      "interpretation": {
+        "title": "对偶与灵敏度分析",
+        "recall": "为一条约束写出对应的对偶变量，并在候选最优解处解释互补松弛条件。"
+      },
+      "graph-colouring": {
+        "title": "图着色",
+        "recall": "利用团给出的下界和一种可行着色方案，证明所用颜色数最少。"
+      },
+      "matching": {
+        "title": "匹配与排程",
+        "recall": "将一条排程限制转化为匹配约束，并检查所有必须分配的节点能否获得匹配。"
+      },
+      "network-lp": {
+        "title": "网络线性规划",
+        "recall": "分别为源点、中转节点和汇点写出流量平衡式，标明流入与流出的正负号。"
+      }
+    }
+  },
+  "ja": {
+    "title": "オペレーションズ・リサーチ",
+    "topics": {
+      "foundations": {
+        "title": "モデル化の基礎",
+        "recall": "変数を選んで単位を明示し、文章で与えられた制限を1つ、実行可能性を表す条件に書き換えてください。"
+      },
+      "geometry": {
+        "title": "幾何と代数",
+        "recall": "実行可能基底解と頂点を対応付け、退化が生じると何が変わるかを説明してください。"
+      },
+      "algorithm": {
+        "title": "求解アルゴリズム",
+        "recall": "実行可能性の維持と目的関数値の改善の観点からピボット操作の妥当性を示し、停止条件を確認してください。"
+      },
+      "interpretation": {
+        "title": "双対性と感度分析",
+        "recall": "1つの制約に対応する双対変数を導入して双対側の式を作り、最適解の候補について相補性条件の意味を説明してください。"
+      },
+      "graph-colouring": {
+        "title": "グラフ彩色",
+        "recall": "クリークから得られる下界と実行可能な彩色を使って、必要な色数が最小であることを示してください。"
+      },
+      "matching": {
+        "title": "マッチングとスケジューリング",
+        "recall": "日程上の制限をマッチングの制約に書き換え、対象となる頂点すべてに相手を割り当てられるか確認してください。"
+      },
+      "network-lp": {
+        "title": "ネットワーク線形計画法",
+        "recall": "始点、中継点、終点について、流入と流出の符号を明示したフローの収支式を書いてください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Investigación operativa",
+    "topics": {
+      "foundations": {
+        "title": "Fundamentos de modelización",
+        "recall": "Elige las variables y sus unidades, y traduce una restricción verbal en una condición de factibilidad."
+      },
+      "geometry": {
+        "title": "Geometría y álgebra",
+        "recall": "Relaciona una solución básica factible con un vértice y explica qué cambia cuando hay degeneración."
+      },
+      "algorithm": {
+        "title": "Algoritmos de resolución",
+        "recall": "Justifica la elección del pivote según la factibilidad y la mejora del objetivo, y comprueba el criterio de parada."
+      },
+      "interpretation": {
+        "title": "Dualidad y análisis de sensibilidad",
+        "recall": "Escribe la condición dual correspondiente a una restricción e interpreta la holgura complementaria en una posible solución óptima."
+      },
+      "graph-colouring": {
+        "title": "Coloración de grafos",
+        "recall": "Usa una cota inferior basada en una clique y una coloración válida para demostrar que el número de colores es óptimo."
+      },
+      "matching": {
+        "title": "Emparejamientos y planificación de horarios",
+        "recall": "Expresa una restricción horaria como condición de emparejamiento y comprueba si puedes asignar todos los nodos necesarios."
+      },
+      "network-lp": {
+        "title": "Programación lineal en redes",
+        "recall": "Escribe el balance de flujos con los signos adecuados en una fuente, un nodo de tránsito y un sumidero."
+      }
+    }
+  },
+  "ko": {
+    "title": "경영과학",
+    "topics": {
+      "foundations": {
+        "title": "모형화의 기초",
+        "recall": "변수를 단위와 함께 정의하고, 말로 주어진 제약 하나를 해가 만족해야 하는 조건식으로 바꿔 보세요."
+      },
+      "geometry": {
+        "title": "기하학과 대수학",
+        "recall": "기저가능해와 꼭짓점의 관계를 설명하고 퇴화가 발생하면 무엇이 달라지는지 살펴보세요."
+      },
+      "algorithm": {
+        "title": "해법 알고리즘",
+        "recall": "해의 실행가능성과 목적함수의 개선을 근거로 피벗 선택을 설명하고, 종료 조건이 충족됐는지 확인해 보세요."
+      },
+      "interpretation": {
+        "title": "쌍대성과 민감도 분석",
+        "recall": "제약식 하나에 대응하는 쌍대변수를 설정하고, 최적해 후보에서 상보적 느슨성 조건의 의미를 설명해 보세요."
+      },
+      "graph-colouring": {
+        "title": "그래프 색칠",
+        "recall": "완전 부분그래프로 필요한 색 수의 하한을 구하고, 실제 색칠 방법을 제시해 최소 색 수를 입증해 보세요."
+      },
+      "matching": {
+        "title": "매칭과 일정계획",
+        "recall": "일정상의 제한을 매칭 제약식으로 바꾸고, 필요한 모든 정점에 짝을 배정할 수 있는지 확인해 보세요."
+      },
+      "network-lp": {
+        "title": "네트워크 선형계획법",
+        "recall": "유입과 유출의 부호를 일관되게 정해 공급점, 경유점, 수요점의 흐름 균형식을 각각 작성해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "運籌學",
+    "topics": {
+      "foundations": {
+        "title": "建模基礎",
+        "recall": "選擇變量並注明單位，把一條文字限制轉化為可行性條件。"
+      },
+      "geometry": {
+        "title": "幾何與代數",
+        "recall": "說明基本可行解與頂點的對應關係，並解釋退化會帶來什麼變化。"
+      },
+      "algorithm": {
+        "title": "求解算法",
+        "recall": "從保持可行性與改善目標值兩方面說明換基的依據，再檢查停止條件。"
+      },
+      "interpretation": {
+        "title": "對偶與靈敏度分析",
+        "recall": "為一條約束寫出對應的對偶變量，並在候選最優解處解釋互補鬆弛條件。"
+      },
+      "graph-colouring": {
+        "title": "圖著色",
+        "recall": "利用團給出的下界和一種可行著色方案，證明所用顏色數最少。"
+      },
+      "matching": {
+        "title": "匹配與排程",
+        "recall": "將一條排程限制轉化為匹配約束，並檢查所有必須分配的節點能否獲得匹配。"
+      },
+      "network-lp": {
+        "title": "網絡線性規劃",
+        "recall": "分別為源點、中轉節點和匯點寫出流量平衡式，標明流入與流出的正負號。"
+      }
+    }
+  }
+}

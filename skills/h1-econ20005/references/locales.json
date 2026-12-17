@@ -1,0 +1,247 @@
+{
+  "zh-Hans": {
+    "title": "竞争与策略",
+    "topics": {
+      "T01": {
+        "title": "博弈论基础与博弈表示",
+        "recall": "先列出参与者、可用信息、可行策略和偏好，再选择适用的均衡概念。"
+      },
+      "T02": {
+        "title": "序贯博弈、逆向归纳与子博弈精炼纳什均衡（SPNE）",
+        "recall": "写出每个决策节点上的条件行动，组成完整策略，包括均衡路径之外的节点。"
+      },
+      "T03": {
+        "title": "离散纯策略的同时行动博弈",
+        "recall": "标出给定对方行动时各自的最佳反应，并说明什么情况可以排除一个候选纯策略均衡。"
+      },
+      "T04": {
+        "title": "混合策略与最佳反应图",
+        "recall": "利用对方在各行动之间无差异的条件反推混合概率，并检查边界情况。"
+      },
+      "T05": {
+        "title": "重复博弈、触发策略与合谋",
+        "recall": "比较单期偏离带来的收益和未来惩罚成本的现值。"
+      },
+      "T06": {
+        "title": "产业组织 I：垄断、古诺、斯塔克尔伯格与伯特兰模型",
+        "recall": "比较两种产量决策方式，一种是双方同时选择产量，另一种是领导者先承诺产量、跟随者再作出反应。"
+      },
+      "T07": {
+        "title": "产品差异化、选址、研发竞赛与寻租",
+        "recall": "先找出对两种产品无差异的消费者所在的位置，再计算差异化产品的需求量。"
+      },
+      "T08": {
+        "title": "逆向选择、信号传递与筛选",
+        "recall": "说明哪一方掌握私人信息，以及哪条激励约束能阻止模仿行为。"
+      },
+      "T09": {
+        "title": "道德风险与激励合约",
+        "recall": "指出哪项行动无法观察，并解释合约如何改变行动激励。"
+      },
+      "T10": {
+        "title": "集体行动、外部性与网络效应",
+        "recall": "区分私人边际收益与社会边际收益，判断实际参与水平高于还是低于社会最优水平。"
+      },
+      "T11": {
+        "title": "拍卖与策略性竞价",
+        "recall": "比较两种拍卖规则下赢家实际支付的金额，并说明对竞标者估值所作的假设。"
+      }
+    }
+  },
+  "ja": {
+    "title": "競争と戦略",
+    "topics": {
+      "T01": {
+        "title": "ゲーム理論の基礎とゲームの表現",
+        "recall": "均衡概念を選ぶ前に、プレイヤー、各自が持つ情報、選択可能な戦略、選好を明示してください。"
+      },
+      "T02": {
+        "title": "逐次手番ゲーム、後ろ向き帰納法、部分ゲーム完全ナッシュ均衡（SPNE）",
+        "recall": "均衡経路から外れる節も含め、すべての決定節でどの行動を取るかを定めた完全な戦略を書いてください。"
+      },
+      "T03": {
+        "title": "離散的な純粋戦略を持つ同時手番ゲーム",
+        "recall": "相手の各行動に対する最適反応に印を付け、どのような場合に純粋戦略均衡の候補を除外できるかを説明してください。"
+      },
+      "T04": {
+        "title": "混合戦略と最適反応の図解",
+        "recall": "相手が複数の行動の間で無差別になる条件から混合確率を逆算し、境界の場合も確認してください。"
+      },
+      "T05": {
+        "title": "繰り返しゲーム、トリガー戦略、共謀",
+        "recall": "1期間だけ逸脱することで得られる利益と、将来受ける罰の費用を現在価値に割り引いた額を比較してください。"
+      },
+      "T06": {
+        "title": "産業組織論 I：独占、クールノー、シュタッケルベルク、ベルトラン",
+        "recall": "両社が同時に生産量を決める場合と、先導企業が先に生産量を確約し、追随企業がそれに応じる場合を比較してください。"
+      },
+      "T07": {
+        "title": "製品差別化、立地、研究開発競争、レントシーキング",
+        "recall": "差別化された製品の需要を求める前に、どちらの製品を選んでも効用が等しくなる消費者の位置を求めてください。"
+      },
+      "T08": {
+        "title": "逆選択、シグナリング、スクリーニング",
+        "recall": "誰が私的情報を持ち、どの誘因制約が模倣を防ぐかを説明してください。"
+      },
+      "T09": {
+        "title": "モラルハザードとインセンティブ契約",
+        "recall": "観察できない行動を特定し、契約が行動のインセンティブをどう変えるかを説明してください。"
+      },
+      "T10": {
+        "title": "集合行為、外部性、ネットワーク効果",
+        "recall": "私的限界便益と社会的限界便益を区別し、参加水準が社会的に最適な水準を上回るか下回るかを予測してください。"
+      },
+      "T11": {
+        "title": "オークションと戦略的入札",
+        "recall": "2つのオークション方式で落札者が支払う金額を比較し、評価額に関する仮定を明示してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Competencia y estrategia",
+    "topics": {
+      "T01": {
+        "title": "Fundamentos y representación de juegos",
+        "recall": "Identifica a los jugadores, la información disponible, las estrategias factibles y las preferencias antes de elegir un concepto de equilibrio."
+      },
+      "T02": {
+        "title": "Juegos secuenciales, inducción hacia atrás y equilibrio de Nash perfecto en subjuegos",
+        "recall": "Especifica qué haría cada jugador en cada nodo de decisión, incluidos los que quedan fuera de la senda de equilibrio."
+      },
+      "T03": {
+        "title": "Juegos simultáneos con estrategias puras discretas",
+        "recall": "Marca las mejores respuestas de cada jugador y explica qué desviación unilateral descartaría un supuesto equilibrio puro."
+      },
+      "T04": {
+        "title": "Estrategias mixtas y geometría de las mejores respuestas",
+        "recall": "Usa la condición de indiferencia del otro jugador para calcular una probabilidad de mezcla y comprueba los casos extremos."
+      },
+      "T05": {
+        "title": "Juegos repetidos, estrategias de castigo y colusión",
+        "recall": "Compara la ganancia de desviarse durante un periodo con el coste descontado de los castigos futuros."
+      },
+      "T06": {
+        "title": "Organización industrial I (monopolio, Cournot, Stackelberg y Bertrand)",
+        "recall": "Compara la elección simultánea de cantidades con el caso en que una empresa líder fija su cantidad antes de que responda la seguidora."
+      },
+      "T07": {
+        "title": "Diferenciación de productos, localización, carreras de I+D y búsqueda de rentas",
+        "recall": "Localiza al consumidor indiferente antes de calcular la demanda de un producto diferenciado."
+      },
+      "T08": {
+        "title": "Selección adversa, señalización y cribado",
+        "recall": "Explica qué parte dispone de información privada y qué restricción de incentivos impide que un tipo imite a otro."
+      },
+      "T09": {
+        "title": "Riesgo moral y contratos de incentivos",
+        "recall": "Identifica la acción que no se puede observar y explica cómo modifica el contrato los incentivos para elegirla."
+      },
+      "T10": {
+        "title": "Acción colectiva, externalidades y efectos de red",
+        "recall": "Distingue el beneficio marginal privado del social y predice si la participación será superior o inferior al óptimo social."
+      },
+      "T11": {
+        "title": "Subastas y estrategias de puja",
+        "recall": "Compara lo que paga el ganador en dos formatos de subasta y especifica los supuestos sobre las valoraciones."
+      }
+    }
+  },
+  "ko": {
+    "title": "경쟁과 전략",
+    "topics": {
+      "T01": {
+        "title": "게임이론의 기초와 게임의 표현",
+        "recall": "균형 개념을 선택하기 전에 경기자, 각자가 가진 정보, 선택 가능한 전략과 선호를 명시해 보세요."
+      },
+      "T02": {
+        "title": "순차게임, 역진귀납법과 부분게임 완전 내시균형(SPNE)",
+        "recall": "균형 경로 밖의 의사결정 마디까지 포함해 각 상황에서 어떤 행동을 할지 완전한 전략으로 작성해 보세요."
+      },
+      "T03": {
+        "title": "이산적인 순수전략을 가진 동시게임",
+        "recall": "상대방의 전략별로 최적반응을 표시하고, 어떤 일방적 전략 변경이 가능하면 제시된 순수전략 균형이 성립하지 않는지 설명해 보세요."
+      },
+      "T04": {
+        "title": "혼합전략과 최적반응 그래프",
+        "recall": "상대방의 무차별 조건에서 혼합확률을 구하고, 확률이 0이나 1인 경계 사례도 확인해 보세요."
+      },
+      "T05": {
+        "title": "반복게임, 방아쇠 전략과 담합",
+        "recall": "한 기간 동안 합의에서 이탈해 얻는 이익과 이후 제재로 인한 손실의 현재가치를 비교해 보세요."
+      },
+      "T06": {
+        "title": "산업조직론 I — 독점, 쿠르노, 슈타켈베르크와 베르트랑",
+        "recall": "두 기업이 동시에 생산량을 정하는 경우와 선도기업이 먼저 생산량을 확정한 뒤 추종기업이 대응하는 경우를 비교해 보세요."
+      },
+      "T07": {
+        "title": "제품 차별화, 입지, 연구개발 경쟁과 지대추구",
+        "recall": "차별화된 제품의 수요를 계산하기 전에 두 제품에서 같은 효용을 얻는 소비자의 위치를 구해 보세요."
+      },
+      "T08": {
+        "title": "역선택, 신호 보내기와 선별",
+        "recall": "누가 사적 정보를 갖고 있는지 밝히고, 어떤 유인제약이 다른 유형의 행동을 모방하지 못하게 하는지 설명해 보세요."
+      },
+      "T09": {
+        "title": "도덕적 해이와 유인계약",
+        "recall": "관찰할 수 없는 행동이 무엇인지 밝히고, 계약이 행동의 유인을 어떻게 바꾸는지 설명해 보세요."
+      },
+      "T10": {
+        "title": "집단행동, 외부효과와 네트워크 효과",
+        "recall": "사적 한계편익과 사회적 한계편익을 구분하고, 실제 참여 수준이 사회적 최적 수준보다 높을지 낮을지 예측해 보세요."
+      },
+      "T11": {
+        "title": "경매와 전략적 입찰",
+        "recall": "두 경매 방식에서 낙찰자가 지불하는 금액을 비교하고, 입찰자들의 가치평가에 관한 가정을 밝혀 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "競爭與策略",
+    "topics": {
+      "T01": {
+        "title": "博弈論基礎與博弈表示",
+        "recall": "先列出參與者、可用信息、可行策略和偏好，再選擇適用的均衡概念。"
+      },
+      "T02": {
+        "title": "序貫博弈、逆向歸納與子博弈精煉納什均衡（SPNE）",
+        "recall": "寫出每個決策節點上的條件行動，組成完整策略，包括均衡路徑之外的節點。"
+      },
+      "T03": {
+        "title": "離散純策略的同時行動博弈",
+        "recall": "標出給定對方行動時各自的最佳反應，並說明什麼情況可以排除一個候選純策略均衡。"
+      },
+      "T04": {
+        "title": "混合策略與最佳反應圖",
+        "recall": "利用對方在各行動之間無差異的條件反推混合概率，並檢查邊界情況。"
+      },
+      "T05": {
+        "title": "重復博弈、觸發策略與合謀",
+        "recall": "比較單期偏離帶來的收益和未來懲罰成本的現值。"
+      },
+      "T06": {
+        "title": "產業組織 I：壟斷、古諾、斯塔克爾伯格與伯特蘭模型",
+        "recall": "比較兩種產量決策方式，一種是雙方同時選擇產量，另一種是領導者先承諾產量、跟隨者再作出反應。"
+      },
+      "T07": {
+        "title": "產品差異化、選址、研發競賽與尋租",
+        "recall": "先找出對兩種產品無差異的消費者所在的位置，再計算差異化產品的需求量。"
+      },
+      "T08": {
+        "title": "逆向選擇、信號傳遞與篩選",
+        "recall": "說明哪一方掌握私人信息，以及哪條激勵約束能阻止模仿行為。"
+      },
+      "T09": {
+        "title": "道德風險與激勵合約",
+        "recall": "指出哪項行動無法觀察，並解釋合約如何改變行動激勵。"
+      },
+      "T10": {
+        "title": "集體行動、外部性與網絡效應",
+        "recall": "區分私人邊際收益與社會邊際收益，判斷實際參與水平高於還是低於社會最優水平。"
+      },
+      "T11": {
+        "title": "拍賣與策略性競價",
+        "recall": "比較兩種拍賣規則下贏家實際支付的金額，並說明對競標者估值所作的假設。"
+      }
+    }
+  }
+}

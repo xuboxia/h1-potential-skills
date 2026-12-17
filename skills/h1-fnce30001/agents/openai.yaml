@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · FNCE30001 · Investments"
+  short_description: "Study FNCE30001 and resume your review queue"
+  default_prompt: "Use $h1-fnce30001 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

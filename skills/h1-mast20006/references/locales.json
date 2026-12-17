@@ -1,0 +1,567 @@
+{
+  "zh-Hans": {
+    "title": "统计学中的概率论",
+    "topics": {
+      "part-1": {
+        "title": "概率论导论",
+        "recall": "说明你分配概率的依据来自哪种对称性或哪项观测。"
+      },
+      "part-2": {
+        "title": "样本空间与事件",
+        "recall": "写出样本空间，使其中的结果足够具体，能够无歧义地描述所给事件。"
+      },
+      "part-3": {
+        "title": "概率模型",
+        "recall": "对给定的概率分配，检查非负性、总概率以及可加性。"
+      },
+      "part-4": {
+        "title": "条件概率",
+        "recall": "确定给定条件后的新样本空间，并把条件概率改写为两个概率的比值。"
+      },
+      "part-5": {
+        "title": "独立事件",
+        "recall": "区分互斥与独立，并指出涉及零概率事件时的例外情况。"
+      },
+      "part-6": {
+        "title": "全概率公式与贝叶斯公式",
+        "recall": "先按各种可能的原因划分观测事件，再反推给定观测结果时各原因的条件概率。"
+      },
+      "part-7": {
+        "title": "离散型随机变量",
+        "recall": "确定一个离散分布的取值范围与归一化常数。"
+      },
+      "part-8": {
+        "title": "数学期望",
+        "recall": "用两种方法计算期望，并说明什么时候适合用指示变量分解。"
+      },
+      "part-9": {
+        "title": "矩与变异性",
+        "recall": "由二阶原点矩求方差，再利用尺度变换检查结果。"
+      },
+      "part-10": {
+        "title": "伯努利模型与二项模型",
+        "recall": "说明二项计数中的一次试验、成功事件和独立性假设分别是什么。"
+      },
+      "part-11": {
+        "title": "矩母函数（MGF）与等待时间分布",
+        "recall": "明确等待时间统计的是试验次数还是失败次数，并检查最小可能取值。"
+      },
+      "part-12": {
+        "title": "泊松模型",
+        "recall": "说明泊松计数由哪个发生率和哪段观测区间决定。"
+      },
+      "part-13": {
+        "title": "概率密度、分布函数与经验分布",
+        "recall": "在概率密度与分布函数之间相互转换，并在每一步标明取值范围。"
+      },
+      "part-14": {
+        "title": "连续型随机变量的矩、母函数与分位数",
+        "recall": "用反函数法求分位数，并说明计算方差需要知道哪些矩。"
+      },
+      "part-15": {
+        "title": "均匀分布与指数分布",
+        "recall": "判断一个等待时间模型是否具有无记忆性，并说明理由。"
+      },
+      "part-16": {
+        "title": "伽马分布与卡方分布",
+        "recall": "先说明伽马分布的参数表示速率还是尺度，再建立它与卡方分布的联系。"
+      },
+      "part-17": {
+        "title": "随机变量变换后的分布",
+        "recall": "找出变换的所有反函数分支，并确定变换后的取值范围。"
+      },
+      "part-18": {
+        "title": "联合分布、边缘分布与三项计数",
+        "recall": "先画出联合分布的取值区域，再通过求和或积分得到边缘分布。"
+      },
+      "part-19": {
+        "title": "协方差、相关性与条件分布",
+        "recall": "运用迭代期望公式区分组内效应与组间效应。"
+      },
+      "part-20": {
+        "title": "二维随机变量的变换",
+        "recall": "画出变换后的区域，并检查雅可比行列式所对应的变换方向。"
+      },
+      "part-21": {
+        "title": "独立样本、随机变量之和与概率界",
+        "recall": "说明方差相加需要哪些假设，并判断可以使用哪种概率界。"
+      },
+      "part-22": {
+        "title": "正态分布基础",
+        "recall": "将正态随机变量标准化，并画出待求概率对应的尾部区域。"
+      },
+      "part-23": {
+        "title": "正态样本的函数",
+        "recall": "区分标准化样本均值与学生化样本均值，并确定相应的自由度。"
+      },
+      "part-24": {
+        "title": "中心极限定理",
+        "recall": "说明应用中心极限定理做近似时，如何中心化和缩放，以及需要满足哪些条件。"
+      },
+      "part-25": {
+        "title": "计数分布的正态近似",
+        "recall": "进行连续性校正，并解释应选用哪一侧的半单位边界来表示所求事件。"
+      },
+      "part-26": {
+        "title": "矩母函数的极限",
+        "recall": "说明用矩母函数（MGF）论证收敛时，需要它在哪个零点邻域内满足条件。"
+      },
+      "part-27": {
+        "title": "二元正态分布",
+        "recall": "利用条件正态分布，说明相关系数与条件均值、条件方差的关系。"
+      }
+    }
+  },
+  "ja": {
+    "title": "統計学のための確率論",
+    "topics": {
+      "part-1": {
+        "title": "確率論入門",
+        "recall": "どのような対称性や観測結果に基づいて確率を割り当てたかを説明してください。"
+      },
+      "part-2": {
+        "title": "標本空間と事象",
+        "recall": "対象の事象を曖昧さなく表せるように、必要な細かさで標本空間を書き出してください。"
+      },
+      "part-3": {
+        "title": "確率モデル",
+        "recall": "与えられた確率の割り当てについて、非負性、確率の総和、加法性を確認してください。"
+      },
+      "part-4": {
+        "title": "条件付き確率",
+        "recall": "条件を付けた後の新たな標本空間を特定し、条件付き確率を2つの確率の比として書いてください。"
+      },
+      "part-5": {
+        "title": "事象の独立性",
+        "recall": "排反と独立を区別し、確率がゼロの事象が関わる例外を示してください。"
+      },
+      "part-6": {
+        "title": "全確率の公式とベイズの定理",
+        "recall": "考えられる原因ごとに観測事象を分割してから、条件付き確率の向きを逆にして原因の事後確率を求めてください。"
+      },
+      "part-7": {
+        "title": "離散型確率変数",
+        "recall": "離散分布の台と正規化定数を求めてください。"
+      },
+      "part-8": {
+        "title": "期待値",
+        "recall": "2通りの方法で期待値を求め、指示変数を使った分解が役立つ場合を説明してください。"
+      },
+      "part-9": {
+        "title": "モーメントとばらつき",
+        "recall": "原点まわりの2次モーメントから分散を求め、尺度を変えたときの結果を確認してください。"
+      },
+      "part-10": {
+        "title": "ベルヌーイモデルと二項モデル",
+        "recall": "二項分布で回数を数えるときの1回の試行、成功に当たる事象、独立性の仮定を明示してください。"
+      },
+      "part-11": {
+        "title": "モーメント母関数（MGF）と待ち時間分布",
+        "recall": "待ち時間として試行回数と失敗回数のどちらを数えるかを明示し、取り得る最小値を確認してください。"
+      },
+      "part-12": {
+        "title": "ポアソンモデル",
+        "recall": "ポアソン分布に従う発生回数を決める単位時間当たりの発生率と観測区間を説明してください。"
+      },
+      "part-13": {
+        "title": "確率密度、分布関数、経験分布",
+        "recall": "分布の台を明示しながら、確率密度関数と分布関数を相互に変換してください。"
+      },
+      "part-14": {
+        "title": "連続型確率変数のモーメント、母関数、分位点",
+        "recall": "分布関数の逆関数を使って分位点を求め、分散の計算に必要なモーメントを挙げてください。"
+      },
+      "part-15": {
+        "title": "一様分布と指数分布",
+        "recall": "ある待ち時間のモデルが無記憶性を持つかどうかを判断し、その根拠を示してください。"
+      },
+      "part-16": {
+        "title": "ガンマ分布とカイ二乗分布",
+        "recall": "ガンマ分布のパラメータが率と尺度のどちらを表すかを明示してから、カイ二乗分布との関係を示してください。"
+      },
+      "part-17": {
+        "title": "確率変数の変換と分布",
+        "recall": "変換の逆関数の枝をすべて特定し、変換後の分布の台を求めてください。"
+      },
+      "part-18": {
+        "title": "同時分布、周辺分布、三項分布の度数",
+        "recall": "同時分布の台を図示してから、和または積分を使って周辺分布を求めてください。"
+      },
+      "part-19": {
+        "title": "共分散、相関、条件付け",
+        "recall": "期待値の反復法則を使って、群内の効果と群間の効果を分けてください。"
+      },
+      "part-20": {
+        "title": "2つの確率変数の変換",
+        "recall": "変換後の領域を図示し、ヤコビアンがどちら向きの変換に対応するかを確認してください。"
+      },
+      "part-21": {
+        "title": "独立標本、和、確率の上界と下界",
+        "recall": "分散を足し合わせるための仮定を示し、どの確率不等式が使えるかを判断してください。"
+      },
+      "part-22": {
+        "title": "正規分布の基礎",
+        "recall": "正規分布に従う変数を標準化し、求めたい確率に対応する裾の領域を図示してください。"
+      },
+      "part-23": {
+        "title": "正規標本の関数",
+        "recall": "標本平均の標準化とスチューデント化を区別し、対応する自由度を求めてください。"
+      },
+      "part-24": {
+        "title": "中心極限定理",
+        "recall": "中心極限定理による近似で、どのように中心化と尺度調整を行うか、またどのような条件が必要かを示してください。"
+      },
+      "part-25": {
+        "title": "計数データの正規近似",
+        "recall": "連続性補正を行い、どちら側に半単位ずらした境界が求める事象に対応するかを説明してください。"
+      },
+      "part-26": {
+        "title": "モーメント母関数の極限",
+        "recall": "モーメント母関数（MGF）の収束を使った議論で、原点のどのような近傍が必要かを示してください。"
+      },
+      "part-27": {
+        "title": "2変量正規分布",
+        "recall": "条件付き正規分布を使って、相関係数と条件付き平均・条件付き分散の関係を示してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Probabilidad para la estadística",
+    "topics": {
+      "part-1": {
+        "title": "Introducción a la probabilidad",
+        "recall": "Explica qué simetría u observación justifica la probabilidad que has asignado."
+      },
+      "part-2": {
+        "title": "Espacio muestral y sucesos",
+        "recall": "Describe el espacio muestral con el detalle necesario para definir el suceso sin ambigüedad."
+      },
+      "part-3": {
+        "title": "Modelos de probabilidad",
+        "recall": "Comprueba la no negatividad, la masa total y la aditividad de una asignación de probabilidades."
+      },
+      "part-4": {
+        "title": "Probabilidad condicional",
+        "recall": "Identifica el nuevo espacio muestral tras condicionar y expresa la probabilidad condicional como un cociente."
+      },
+      "part-5": {
+        "title": "Sucesos independientes",
+        "recall": "Distingue los sucesos incompatibles de los independientes y señala el caso excepcional de probabilidad nula."
+      },
+      "part-6": {
+        "title": "Probabilidad total y teorema de Bayes",
+        "recall": "Descompón el suceso observado según sus posibles causas antes de invertir el sentido de una probabilidad condicional."
+      },
+      "part-7": {
+        "title": "Variables aleatorias discretas",
+        "recall": "Determina el soporte y la constante de normalización de una distribución discreta."
+      },
+      "part-8": {
+        "title": "Esperanza matemática",
+        "recall": "Calcula una esperanza de dos formas y explica cuándo conviene descomponer la variable en una suma de indicadores."
+      },
+      "part-9": {
+        "title": "Momentos y variabilidad",
+        "recall": "Calcula la varianza a partir del segundo momento y comprueba cómo cambia al modificar la escala."
+      },
+      "part-10": {
+        "title": "Modelos de Bernoulli y binomial",
+        "recall": "Identifica el ensayo, el suceso considerado éxito y los supuestos de independencia que justifican un recuento binomial."
+      },
+      "part-11": {
+        "title": "Funciones generadoras de momentos y tiempos de espera",
+        "recall": "Especifica si el tiempo de espera cuenta ensayos o fracasos y comprueba su valor mínimo posible."
+      },
+      "part-12": {
+        "title": "Modelos de Poisson",
+        "recall": "Explica qué tasa y qué intervalo de exposición determinan el recuento en un modelo de Poisson."
+      },
+      "part-13": {
+        "title": "Densidades, funciones de distribución y distribuciones empíricas",
+        "recall": "Pasa de una densidad a su función de distribución y viceversa, indicando en cada paso el soporte."
+      },
+      "part-14": {
+        "title": "Momentos de variables continuas, funciones generadoras y cuantiles",
+        "recall": "Obtén un cuantil por inversión e indica qué momentos necesitas para calcular la varianza."
+      },
+      "part-15": {
+        "title": "Modelos uniforme y exponencial",
+        "recall": "Determina si un modelo de tiempo de espera tiene la propiedad de falta de memoria y justifica tu respuesta."
+      },
+      "part-16": {
+        "title": "Distribuciones gamma y ji cuadrado",
+        "recall": "Aclara si el parámetro de la distribución gamma representa una tasa o una escala antes de relacionarla con la ji cuadrado."
+      },
+      "part-17": {
+        "title": "Distribuciones de variables transformadas",
+        "recall": "Identifica todas las ramas de la transformación inversa y determina el nuevo soporte."
+      },
+      "part-18": {
+        "title": "Distribuciones conjuntas, marginales y recuentos trinomiales",
+        "recall": "Dibuja el soporte conjunto antes de sumar o integrar para obtener una distribución marginal."
+      },
+      "part-19": {
+        "title": "Covarianza, correlación y condicionamiento",
+        "recall": "Usa la ley de la esperanza iterada para separar los efectos dentro de los grupos de los efectos entre grupos."
+      },
+      "part-20": {
+        "title": "Transformaciones de pares de variables",
+        "recall": "Dibuja la región transformada y comprueba si necesitas el jacobiano de la transformación directa o de la inversa."
+      },
+      "part-21": {
+        "title": "Muestras independientes, sumas y cotas de probabilidad",
+        "recall": "Indica bajo qué supuestos puedes sumar las varianzas y determina qué cota de probabilidad puedes aplicar."
+      },
+      "part-22": {
+        "title": "Fundamentos de la distribución normal",
+        "recall": "Estandariza una variable normal y sombrea la cola cuya probabilidad buscas."
+      },
+      "part-23": {
+        "title": "Funciones de muestras normales",
+        "recall": "Distingue la media estandarizada de la media studentizada e identifica los grados de libertad."
+      },
+      "part-24": {
+        "title": "Teorema central del límite",
+        "recall": "Especifica cómo centrar y escalar la variable y qué condiciones permiten aplicar la aproximación del teorema central del límite."
+      },
+      "part-25": {
+        "title": "Aproximación normal de recuentos",
+        "recall": "Aplica la corrección de continuidad y justifica qué límite desplazado media unidad representa el suceso."
+      },
+      "part-26": {
+        "title": "Límites de funciones generadoras de momentos",
+        "recall": "Identifica el entorno de cero necesario para justificar la convergencia mediante funciones generadoras de momentos."
+      },
+      "part-27": {
+        "title": "Distribución normal bivariante",
+        "recall": "Usa la distribución normal condicional para relacionar la correlación con la media y la varianza condicionales."
+      }
+    }
+  },
+  "ko": {
+    "title": "통계학을 위한 확률론",
+    "topics": {
+      "part-1": {
+        "title": "확률 입문",
+        "recall": "어떤 대칭성이나 관측 결과를 근거로 확률을 정했는지 설명해 보세요."
+      },
+      "part-2": {
+        "title": "표본공간과 사건",
+        "recall": "주어진 사건을 모호함 없이 표현할 수 있도록 표본공간을 충분히 구체적으로 적어 보세요."
+      },
+      "part-3": {
+        "title": "확률모형",
+        "recall": "주어진 확률이 음이 아닌지, 전체 확률이 1인지, 가법성이 성립하는지 확인해 보세요."
+      },
+      "part-4": {
+        "title": "조건부확률",
+        "recall": "조건이 주어진 뒤의 표본공간을 확인하고, 조건부확률을 두 확률의 비로 나타내 보세요."
+      },
+      "part-5": {
+        "title": "독립사건",
+        "recall": "배반사건과 독립사건을 구분하고, 확률이 0인 사건이 있을 때 어떤 예외가 생기는지 설명해 보세요."
+      },
+      "part-6": {
+        "title": "전확률 공식과 베이즈 정리",
+        "recall": "가능한 원인에 따라 관측된 사건을 나눈 뒤 조건의 방향을 바꾸어 확률을 구해 보세요."
+      },
+      "part-7": {
+        "title": "이산확률변수",
+        "recall": "이산분포에서 양의 확률을 갖는 값들의 집합과 정규화 상수를 구해 보세요."
+      },
+      "part-8": {
+        "title": "기댓값",
+        "recall": "두 가지 방법으로 기댓값을 계산하고, 언제 지시확률변수의 합으로 분해하면 유용한지 설명해 보세요."
+      },
+      "part-9": {
+        "title": "적률과 산포도",
+        "recall": "2차 적률에서 분산을 구한 뒤 척도를 바꾸었을 때 결과가 어떻게 달라지는지 확인해 보세요."
+      },
+      "part-10": {
+        "title": "베르누이 모형과 이항모형",
+        "recall": "이항분포로 성공 횟수를 셀 때 한 번의 시행과 성공 사건을 정의하고, 독립성에 관한 가정을 밝혀 보세요."
+      },
+      "part-11": {
+        "title": "적률생성함수(MGF)와 대기시간 분포",
+        "recall": "대기시간이 전체 시행 횟수인지 실패 횟수인지 밝히고, 가능한 최솟값을 확인해 보세요."
+      },
+      "part-12": {
+        "title": "포아송 모형",
+        "recall": "포아송 모형에서 사건 발생 횟수의 분포를 정하는 단위당 발생률과 관측 구간을 설명해 보세요."
+      },
+      "part-13": {
+        "title": "확률밀도함수, 누적분포함수와 경험분포",
+        "recall": "확률변수가 값을 가질 수 있는 범위를 표시하면서 확률밀도함수와 누적분포함수를 서로 변환해 보세요."
+      },
+      "part-14": {
+        "title": "연속분포의 적률, 생성함수와 분위수",
+        "recall": "누적분포함수를 역으로 풀어 분위수를 구하고, 분산 계산에 필요한 적률을 밝혀 보세요."
+      },
+      "part-15": {
+        "title": "균등분포와 지수분포",
+        "recall": "주어진 대기시간 모형이 무기억성을 갖는지 판단하고 그 근거를 설명해 보세요."
+      },
+      "part-16": {
+        "title": "감마분포와 카이제곱분포",
+        "recall": "감마분포의 모수가 율모수인지 척도모수인지 먼저 밝힌 뒤 카이제곱분포와의 관계를 설명해 보세요."
+      },
+      "part-17": {
+        "title": "확률변수의 변환과 분포",
+        "recall": "변환식의 역함수가 구간별로 어떻게 나뉘는지 모두 확인하고, 변환된 확률변수의 값의 범위를 구해 보세요."
+      },
+      "part-18": {
+        "title": "결합분포, 주변분포와 삼항분포",
+        "recall": "두 변수가 함께 가질 수 있는 값의 영역을 먼저 그린 뒤 합이나 적분으로 주변분포를 구해 보세요."
+      },
+      "part-19": {
+        "title": "공분산, 상관관계와 조건부기댓값",
+        "recall": "반복기댓값의 법칙을 이용해 집단 내 효과와 집단 간 효과를 구분해 보세요."
+      },
+      "part-20": {
+        "title": "두 확률변수의 변환",
+        "recall": "변환된 영역을 그리고 야코비 행렬식을 어느 방향의 변환에 대해 구해야 하는지 확인해 보세요."
+      },
+      "part-21": {
+        "title": "독립표본, 확률변수의 합과 확률 부등식",
+        "recall": "분산을 더할 수 있는 조건을 밝히고, 주어진 정보로 어떤 확률 부등식을 적용할 수 있는지 판단해 보세요."
+      },
+      "part-22": {
+        "title": "정규분포의 기초",
+        "recall": "정규확률변수를 표준화하고 구하려는 확률에 해당하는 꼬리 영역을 그려 보세요."
+      },
+      "part-23": {
+        "title": "정규표본의 함수",
+        "recall": "모표준편차로 표준화한 표본평균과 표본표준편차를 사용한 t 통계량을 구분하고 자유도를 밝혀 보세요."
+      },
+      "part-24": {
+        "title": "중심극한정리",
+        "recall": "중심극한정리로 분포를 근사할 때 어떤 값을 빼고 무엇으로 나누는지, 어떤 조건이 필요한지 설명해 보세요."
+      },
+      "part-25": {
+        "title": "횟수 자료의 정규근사",
+        "recall": "연속성 수정을 적용하고, 해당 사건의 경계에서 어느 쪽으로 0.5를 조정하는지 설명해 보세요."
+      },
+      "part-26": {
+        "title": "적률생성함수의 극한",
+        "recall": "적률생성함수의 수렴으로 분포수렴을 보이려면 0을 포함하는 어떤 근방에서 수렴해야 하는지 밝혀 보세요."
+      },
+      "part-27": {
+        "title": "이변량 정규분포",
+        "recall": "조건부 정규분포를 이용해 상관계수가 조건부평균과 조건부분산에 어떻게 반영되는지 설명해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "統計學中的概率論",
+    "topics": {
+      "part-1": {
+        "title": "概率論導論",
+        "recall": "說明你分配概率的依據來自哪種對稱性或哪項觀測。"
+      },
+      "part-2": {
+        "title": "樣本空間與事件",
+        "recall": "寫出樣本空間，使其中的結果足夠具體，能夠無歧義地描述所給事件。"
+      },
+      "part-3": {
+        "title": "概率模型",
+        "recall": "對給定的概率分配，檢查非負性、總概率以及可加性。"
+      },
+      "part-4": {
+        "title": "條件概率",
+        "recall": "確定給定條件後的新樣本空間，並把條件概率改寫為兩個概率的比值。"
+      },
+      "part-5": {
+        "title": "獨立事件",
+        "recall": "區分互斥與獨立，並指出涉及零概率事件時的例外情況。"
+      },
+      "part-6": {
+        "title": "全概率公式與貝葉斯公式",
+        "recall": "先按各種可能的原因劃分觀測事件，再反推給定觀測結果時各原因的條件概率。"
+      },
+      "part-7": {
+        "title": "離散型隨機變量",
+        "recall": "確定一個離散分布的取值範圍與歸一化常數。"
+      },
+      "part-8": {
+        "title": "數學期望",
+        "recall": "用兩種方法計算期望，並說明什麼時候適合用指示變量分解。"
+      },
+      "part-9": {
+        "title": "矩與變異性",
+        "recall": "由二階原點矩求方差，再利用尺度變換檢查結果。"
+      },
+      "part-10": {
+        "title": "伯努利模型與二項模型",
+        "recall": "說明二項計數中的一次試驗、成功事件和獨立性假設分別是什麼。"
+      },
+      "part-11": {
+        "title": "矩母函數（MGF）與等待時間分布",
+        "recall": "明確等待時間統計的是試驗次數還是失敗次數，並檢查最小可能取值。"
+      },
+      "part-12": {
+        "title": "泊松模型",
+        "recall": "說明泊松計數由哪個發生率和哪段觀測區間決定。"
+      },
+      "part-13": {
+        "title": "概率密度、分布函數與經驗分布",
+        "recall": "在概率密度與分布函數之間相互轉換，並在每一步標明取值範圍。"
+      },
+      "part-14": {
+        "title": "連續型隨機變量的矩、母函數與分位數",
+        "recall": "用反函數法求分位數，並說明計算方差需要知道哪些矩。"
+      },
+      "part-15": {
+        "title": "均勻分布與指數分布",
+        "recall": "判斷一個等待時間模型是否具有無記憶性，並說明理由。"
+      },
+      "part-16": {
+        "title": "伽馬分布與卡方分布",
+        "recall": "先說明伽馬分布的參數表示速率還是尺度，再建立它與卡方分布的聯繫。"
+      },
+      "part-17": {
+        "title": "隨機變量變換後的分布",
+        "recall": "找出變換的所有反函數分支，並確定變換後的取值範圍。"
+      },
+      "part-18": {
+        "title": "聯合分布、邊緣分布與三項計數",
+        "recall": "先畫出聯合分布的取值區域，再通過求和或積分得到邊緣分布。"
+      },
+      "part-19": {
+        "title": "協方差、相關性與條件分布",
+        "recall": "運用迭代期望公式區分組內效應與組間效應。"
+      },
+      "part-20": {
+        "title": "二維隨機變量的變換",
+        "recall": "畫出變換後的區域，並檢查雅可比行列式所對應的變換方向。"
+      },
+      "part-21": {
+        "title": "獨立樣本、隨機變量之和與概率界",
+        "recall": "說明方差相加需要哪些假設，並判斷可以使用哪種概率界。"
+      },
+      "part-22": {
+        "title": "正態分布基礎",
+        "recall": "將正態隨機變量標準化，並畫出待求概率對應的尾部區域。"
+      },
+      "part-23": {
+        "title": "正態樣本的函數",
+        "recall": "區分標準化樣本均值與學生化樣本均值，並確定相應的自由度。"
+      },
+      "part-24": {
+        "title": "中心極限定理",
+        "recall": "說明應用中心極限定理做近似時，如何中心化和縮放，以及需要滿足哪些條件。"
+      },
+      "part-25": {
+        "title": "計數分布的正態近似",
+        "recall": "進行連續性校正，並解釋應選用哪一側的半單位邊界來表示所求事件。"
+      },
+      "part-26": {
+        "title": "矩母函數的極限",
+        "recall": "說明用矩母函數（MGF）論證收斂時，需要它在哪個零點鄰域內滿足條件。"
+      },
+      "part-27": {
+        "title": "二元正態分布",
+        "recall": "利用條件正態分布，說明相關係數與條件均值、條件方差的關係。"
+      }
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "zh-Hans": {
+    "title": "宏观经济学导论",
+    "topics": {
+      "T01": {
+        "title": "GDP 与国民经济核算",
+        "recall": "从是否属于最终产出、生产地点和生产时间三个方面判断一笔交易是否应计入 GDP。"
+      },
+      "T02": {
+        "title": "通货膨胀、价格指数与利率",
+        "recall": "解释更换基年如何影响价格指数的数值及据此测得的通胀率。"
+      },
+      "T03": {
+        "title": "劳动力市场与经济周期",
+        "recall": "区分失业状况的变化与劳动力参与率的变化。"
+      },
+      "T04": {
+        "title": "凯恩斯模型与乘数",
+        "recall": "沿着计划支出的变化分析一次支出冲击的传导过程，指出其中的漏出项。"
+      },
+      "T05": {
+        "title": "财政政策与政府债务",
+        "recall": "说明初级财政赤字与政府债务占产出比重的变化之间有何联系。"
+      },
+      "T06": {
+        "title": "货币政策",
+        "recall": "说明政策利率的变化如何传导至总需求，并举出一个可能削弱传导效果的原因。"
+      },
+      "T07": {
+        "title": "总需求与总供给模型（AD–AS）",
+        "recall": "画出经济在供给冲击后的短期和较长期反应，并指出推动调整的机制。"
+      },
+      "T08": {
+        "title": "储蓄、投资与资本形成",
+        "recall": "明确资本流动性的假设，再分析储蓄变化如何影响投资。"
+      },
+      "T09": {
+        "title": "生产、生活水平与增长核算",
+        "recall": "比较每名劳动者的产出时，分别说明资本深化与生产率增长的贡献。"
+      },
+      "T10": {
+        "title": "索洛–斯旺增长模型",
+        "recall": "区分每名劳动者产出在过渡期的变化与其长期增长率的变化。"
+      },
+      "T11": {
+        "title": "国际贸易",
+        "recall": "根据机会成本，确定能让双方都从贸易中获益的交换比率范围。"
+      },
+      "T12": {
+        "title": "汇率与汇率制度",
+        "recall": "先说明汇率的标价方式，再预测货币升值的影响。"
+      },
+      "T13": {
+        "title": "国际收支与国际资本流动",
+        "recall": "统一正负号的约定，说明经常账户收支、储蓄、投资和对外融资之间的关系。"
+      }
+    }
+  },
+  "ja": {
+    "title": "マクロ経済学入門",
+    "topics": {
+      "T01": {
+        "title": "GDP と国民経済計算",
+        "recall": "ある取引を GDP に含めるか判断する前に、最終生産物に該当するか、どこでいつ生産されたかを確認してください。"
+      },
+      "T02": {
+        "title": "インフレ、物価指数、金利",
+        "recall": "基準年の変更が物価指数の水準と計測されるインフレ率にどう影響するかを説明してください。"
+      },
+      "T03": {
+        "title": "労働市場と景気循環",
+        "recall": "失業の状況が変わることと、労働力率が変わることを区別してください。"
+      },
+      "T04": {
+        "title": "ケインズ型モデルと乗数",
+        "recall": "支出ショックが計画支出を通じて波及する過程をたどり、所得循環からの漏出項目を特定してください。"
+      },
+      "T05": {
+        "title": "財政政策と政府債務",
+        "recall": "基礎的財政収支の赤字が政府債務の対 GDP 比の変化にどう結び付くかを説明してください。"
+      },
+      "T06": {
+        "title": "金融政策",
+        "recall": "政策金利の変更が需要に波及する過程をたどり、その波及効果が弱まる理由を1つ挙げてください。"
+      },
+      "T07": {
+        "title": "総需要・総供給モデル（AD–AS）",
+        "recall": "供給ショックに対する短期とより長期の反応を図示し、調整が進む仕組みを説明してください。"
+      },
+      "T08": {
+        "title": "貯蓄、投資、資本形成",
+        "recall": "資本移動についての仮定を明示し、その下で貯蓄の変化が投資にどう影響するかをたどってください。"
+      },
+      "T09": {
+        "title": "生産、生活水準、成長会計",
+        "recall": "労働者1人当たりの産出量を比較する際に、資本深化と生産性上昇の寄与を分けてください。"
+      },
+      "T10": {
+        "title": "ソロー＝スワン成長モデル",
+        "recall": "移行過程での労働者1人当たり産出量の変化と、その長期成長率の変化を区別してください。"
+      },
+      "T11": {
+        "title": "国際貿易",
+        "recall": "機会費用を使って、双方に利益をもたらす交易条件の範囲を求めてください。"
+      },
+      "T12": {
+        "title": "為替レートと為替制度",
+        "recall": "為替レートの表示方法を明示してから、通貨の増価がもたらす影響を予測してください。"
+      },
+      "T13": {
+        "title": "国際収支と国際資本移動",
+        "recall": "符号の取り方を統一し、経常収支と貯蓄、投資、海外からの資金調達との関係を説明してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Introducción a la macroeconomía",
+    "topics": {
+      "T01": {
+        "title": "PIB y contabilidad nacional",
+        "recall": "Antes de incluir una transacción en el PIB, determina si corresponde a producción final, dónde se produjo y en qué periodo."
+      },
+      "T02": {
+        "title": "Inflación, índices de precios y tipos de interés",
+        "recall": "Explica cómo afecta un cambio de año base al nivel del índice y a la inflación medida."
+      },
+      "T03": {
+        "title": "Mercado laboral y ciclo económico",
+        "recall": "Distingue una variación del desempleo de un cambio en la tasa de actividad."
+      },
+      "T04": {
+        "title": "Modelo keynesiano y multiplicador",
+        "recall": "Sigue el efecto de una variación inicial del gasto sobre el gasto planeado e identifica las fugas del circuito de la renta."
+      },
+      "T05": {
+        "title": "Política fiscal y deuda pública",
+        "recall": "Explica cómo se relaciona el déficit primario con la variación de la deuda pública como proporción del PIB."
+      },
+      "T06": {
+        "title": "Política monetaria",
+        "recall": "Explica cómo se transmite un cambio del tipo de interés oficial a la demanda e indica qué podría debilitar esa transmisión."
+      },
+      "T07": {
+        "title": "Modelo de oferta y demanda agregadas",
+        "recall": "Representa gráficamente la respuesta a una perturbación de oferta a corto y a más largo plazo e identifica el mecanismo de ajuste."
+      },
+      "T08": {
+        "title": "Ahorro, inversión y formación de capital",
+        "recall": "Indica qué supones sobre la movilidad del capital y explica cómo afectaría un cambio del ahorro a la inversión."
+      },
+      "T09": {
+        "title": "Producción, nivel de vida y contabilidad del crecimiento",
+        "recall": "Al comparar la producción por trabajador, separa el efecto del aumento del capital por trabajador del efecto de la productividad."
+      },
+      "T10": {
+        "title": "Modelo de crecimiento de Solow y Swan",
+        "recall": "Distingue la transición de la producción por trabajador hacia un nuevo nivel de un cambio en su tasa de crecimiento a largo plazo."
+      },
+      "T11": {
+        "title": "Comercio internacional",
+        "recall": "Usa los costes de oportunidad para determinar el intervalo de relaciones de intercambio que beneficia a ambas partes."
+      },
+      "T12": {
+        "title": "Tipos de cambio y regímenes cambiarios",
+        "recall": "Indica cómo se cotiza el tipo de cambio antes de predecir el efecto de una apreciación."
+      },
+      "T13": {
+        "title": "Balanza de pagos y flujos internacionales de capital",
+        "recall": "Relaciona la cuenta corriente con el ahorro, la inversión y la financiación exterior usando una convención de signos coherente."
+      }
+    }
+  },
+  "ko": {
+    "title": "거시경제학 입문",
+    "topics": {
+      "T01": {
+        "title": "국내총생산과 국민계정",
+        "recall": "한 거래를 GDP에 포함할지 결정하기 전에 최종 생산물 여부, 생산 장소, 생산 시점을 기준으로 분류해 보세요."
+      },
+      "T02": {
+        "title": "인플레이션, 물가지수와 이자율",
+        "recall": "기준 연도를 바꾸면 물가지수 수준과 측정된 물가상승률이 각각 어떻게 달라지는지 설명해 보세요."
+      },
+      "T03": {
+        "title": "노동시장과 경기변동",
+        "recall": "실업률의 변화와 경제활동참가율의 변화를 구분해 보세요."
+      },
+      "T04": {
+        "title": "케인스 모형과 승수",
+        "recall": "지출 충격이 계획지출을 통해 파급되는 과정을 추적하고, 어떤 항목이 소득 순환에서 누출되는지 찾아보세요."
+      },
+      "T05": {
+        "title": "재정정책과 정부부채",
+        "recall": "기초재정수지 적자와 GDP 대비 정부부채 비율의 변화가 어떻게 연결되는지 설명해 보세요."
+      },
+      "T06": {
+        "title": "통화정책",
+        "recall": "기준금리 변화가 총수요에 영향을 미치는 경로를 설명하고, 그 효과가 약해질 수 있는 이유를 하나 들어 보세요."
+      },
+      "T07": {
+        "title": "총수요·총공급 모형(AD–AS)",
+        "recall": "공급 충격에 따른 단기 및 장기 반응을 그래프로 나타내고, 조정이 어떻게 이루어지는지 설명해 보세요."
+      },
+      "T08": {
+        "title": "저축, 투자와 자본 형성",
+        "recall": "먼저 자본 이동성에 관한 가정을 밝히고, 저축의 변화가 투자에 미치는 영향을 추적해 보세요."
+      },
+      "T09": {
+        "title": "생산, 생활수준과 성장회계",
+        "recall": "근로자 1인당 산출량을 비교할 때 자본 심화의 효과와 생산성 향상의 효과를 구분해 보세요."
+      },
+      "T10": {
+        "title": "솔로–스완 성장 모형",
+        "recall": "근로자 1인당 산출량이 새로운 균형으로 이행하는 과정과 장기 성장률 자체의 변화를 구분해 보세요."
+      },
+      "T11": {
+        "title": "국제무역",
+        "recall": "기회비용을 이용해 양국이 모두 이득을 얻을 수 있는 교역조건의 범위를 구해 보세요."
+      },
+      "T12": {
+        "title": "환율과 환율제도",
+        "recall": "먼저 환율 표시 방식을 밝힌 다음 통화가치 상승이 미치는 영향을 예측해 보세요."
+      },
+      "T13": {
+        "title": "국제수지와 국제 자본 이동",
+        "recall": "일관된 부호 규칙을 적용해 경상수지와 저축, 투자, 해외 자금 조달의 관계를 확인해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "宏觀經濟學導論",
+    "topics": {
+      "T01": {
+        "title": "GDP 與國民經濟覈算",
+        "recall": "從是否屬於最終產出、生產地點和生產時間三個方面判斷一筆交易是否應計入 GDP。"
+      },
+      "T02": {
+        "title": "通貨膨脹、價格指數與利率",
+        "recall": "解釋更換基年如何影響價格指數的數值及據此測得的通脹率。"
+      },
+      "T03": {
+        "title": "勞動力市場與經濟週期",
+        "recall": "區分失業狀況的變化與勞動力參與率的變化。"
+      },
+      "T04": {
+        "title": "凱恩斯模型與乘數",
+        "recall": "沿著計劃支出的變化分析一次支出衝擊的傳導過程，指出其中的漏出項。"
+      },
+      "T05": {
+        "title": "財政政策與政府債務",
+        "recall": "說明初級財政赤字與政府債務佔產出比重的變化之間有何聯繫。"
+      },
+      "T06": {
+        "title": "貨幣政策",
+        "recall": "說明政策利率的變化如何傳導至總需求，並舉出一個可能削弱傳導效果的原因。"
+      },
+      "T07": {
+        "title": "總需求與總供給模型（AD–AS）",
+        "recall": "畫出經濟在供給衝擊後的短期和較長期反應，並指出推動調整的機制。"
+      },
+      "T08": {
+        "title": "儲蓄、投資與資本形成",
+        "recall": "明確資本流動性的假設，再分析儲蓄變化如何影響投資。"
+      },
+      "T09": {
+        "title": "生產、生活水平與增長覈算",
+        "recall": "比較每名勞動者的產出時，分別說明資本深化與生產率增長的貢獻。"
+      },
+      "T10": {
+        "title": "索洛–斯旺增長模型",
+        "recall": "區分每名勞動者產出在過渡期的變化與其長期增長率的變化。"
+      },
+      "T11": {
+        "title": "國際貿易",
+        "recall": "根據機會成本，確定能讓雙方都從貿易中獲益的交換比率範圍。"
+      },
+      "T12": {
+        "title": "匯率與匯率制度",
+        "recall": "先說明匯率的標價方式，再預測貨幣升值的影響。"
+      },
+      "T13": {
+        "title": "國際收支與國際資本流動",
+        "recall": "統一正負號的約定，說明經常賬戶收支、儲蓄、投資和對外融資之間的關係。"
+      }
+    }
+  }
+}

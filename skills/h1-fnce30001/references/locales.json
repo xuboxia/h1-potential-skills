@@ -1,0 +1,247 @@
+{
+  "zh-Hans": {
+    "title": "投资学",
+    "topics": {
+      "W1": {
+        "title": "投资基础与无风险债券",
+        "recall": "在时间线上标出无风险债券每笔付款的日期，并为每笔付款选择折现因子。"
+      },
+      "W2": {
+        "title": "风险债券与利率期限结构",
+        "recall": "当借款人可能违约时，说明按承诺付款计算的收益率遗漏了哪些因素。"
+      },
+      "W3": {
+        "title": "债券投资组合管理",
+        "recall": "当收益率曲线发生非平行移动时，解释久期对冲的效果会如何变化。"
+      },
+      "W4": {
+        "title": "风险、收益与资本配置",
+        "recall": "区分调整风险资产的配置比例与改变风险资产组合本身的构成。"
+      },
+      "W5": {
+        "title": "分散投资与投资组合选择",
+        "recall": "解释为什么组合两项高波动资产可能降低风险，并指出一种边界情形。"
+      },
+      "W7": {
+        "title": "资本资产定价模型（CAPM）",
+        "recall": "借助证券市场线区分预期收益率、必要收益率与预测的超额收益（α）。"
+      },
+      "W8": {
+        "title": "指数模型、多因子模型与套利定价理论（APT）",
+        "recall": "区分共同因子风险与残差风险，并说明所用的分散化假设。"
+      },
+      "W9": {
+        "title": "业绩评估与归因",
+        "recall": "将投资组合与基准比较，分别说明资产配置与证券选择对业绩的贡献。"
+      },
+      "W10": {
+        "title": "金融市场、交易与杠杆",
+        "recall": "先按顺序找出一笔可立即成交的订单会与哪些挂单成交，再计算平均成交价。"
+      },
+      "W11": {
+        "title": "行为金融与金融史",
+        "recall": "针对一种收益率规律提出两种不同的解释，并指出什么证据能区分它们。"
+      },
+      "W12": {
+        "title": "综合应用与期末复习",
+        "recall": "针对一个估值结论，依次核对假设、现金流和折现过程，最后检验结果是否合理。"
+      }
+    }
+  },
+  "ja": {
+    "title": "投資論",
+    "topics": {
+      "W1": {
+        "title": "投資の基礎と無リスク債券",
+        "recall": "無リスク債券の各支払額と支払日を時間軸に沿って図示し、それぞれの割引係数を選んでください。"
+      },
+      "W2": {
+        "title": "信用リスクのある債券と金利の期間構造",
+        "recall": "借り手が債務不履行に陥る可能性があるとき、約定どおりの支払いを前提とする利回りに何が反映されていないかを説明してください。"
+      },
+      "W3": {
+        "title": "債券ポートフォリオの運用",
+        "recall": "イールドカーブが平行移動しない場合、デュレーションによるヘッジの効果がどう変わるかを説明してください。"
+      },
+      "W4": {
+        "title": "リスク、リターン、資本配分",
+        "recall": "リスク資産への配分比率を変えることと、リスク資産ポートフォリオ自体の構成を変えることを区別してください。"
+      },
+      "W5": {
+        "title": "分散投資とポートフォリオ選択",
+        "recall": "価格変動の大きい2資産を組み合わせるとリスクを抑えられる場合がある理由を説明し、境界となる例を1つ挙げてください。"
+      },
+      "W7": {
+        "title": "資本資産価格モデル（CAPM）",
+        "recall": "証券市場線を使い、期待収益率、要求収益率、予測アルファ（α）を区別してください。"
+      },
+      "W8": {
+        "title": "指数モデル、マルチファクターモデル、裁定価格理論（APT）",
+        "recall": "共通因子によるリスクと残差リスクを分け、分散投資についての仮定を明示してください。"
+      },
+      "W9": {
+        "title": "運用成績の評価と要因分析",
+        "recall": "ポートフォリオをベンチマークと比較し、資産配分と銘柄選択の寄与を分けてください。"
+      },
+      "W10": {
+        "title": "金融市場、取引、レバレッジ",
+        "recall": "すぐに約定できる注文が板上のどの注文と順に約定するかをたどり、平均約定価格を求めてください。"
+      },
+      "W11": {
+        "title": "行動ファイナンスと金融史",
+        "recall": "あるリターンのパターンについて、競合する2つの説明を挙げ、どのような証拠があれば両者を区別できるかを示してください。"
+      },
+      "W12": {
+        "title": "総合演習と期末試験対策",
+        "recall": "ある評価額について、前提条件、キャッシュフロー、割引計算を順にたどり、結果が妥当かどうかを確認してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Inversiones",
+    "topics": {
+      "W1": {
+        "title": "Fundamentos y bonos sin riesgo",
+        "recall": "Sitúa los pagos de un bono sin riesgo en sus fechas y elige el factor de descuento que corresponde a cada uno."
+      },
+      "W2": {
+        "title": "Bonos con riesgo y estructura temporal de los tipos de interés",
+        "recall": "Explica qué omite la rentabilidad prometida de un bono cuando existe riesgo de impago."
+      },
+      "W3": {
+        "title": "Gestión de carteras de bonos",
+        "recall": "Explica cómo responde una cobertura por duración ante un desplazamiento no paralelo de la curva de rendimientos."
+      },
+      "W4": {
+        "title": "Riesgo, rentabilidad y asignación de capital",
+        "recall": "Distingue un cambio en la proporción invertida en la cartera de riesgo de un cambio en la composición de esa cartera."
+      },
+      "W5": {
+        "title": "Diversificación y elección de cartera",
+        "recall": "Explica por qué combinar dos activos volátiles puede reducir el riesgo e identifica un caso límite."
+      },
+      "W7": {
+        "title": "Modelo de valoración de activos de capital (CAPM)",
+        "recall": "Usa la línea del mercado de valores para distinguir la rentabilidad esperada, la exigida y el alfa previsto."
+      },
+      "W8": {
+        "title": "Modelos de índices, modelos multifactoriales y APT",
+        "recall": "Separa el riesgo de los factores comunes del riesgo residual y especifica el supuesto de diversificación."
+      },
+      "W9": {
+        "title": "Evaluación y atribución del rendimiento",
+        "recall": "Compara una cartera con su índice de referencia y separa el efecto de la asignación de activos del de la selección de valores."
+      },
+      "W10": {
+        "title": "Mercados financieros, negociación y apalancamiento",
+        "recall": "Identifica qué órdenes del libro se ejecutan contra una orden que puede cruzarse de inmediato y calcula el precio medio de ejecución."
+      },
+      "W11": {
+        "title": "Finanzas conductuales e historia financiera",
+        "recall": "Propón dos explicaciones alternativas para un patrón de rentabilidades e identifica qué evidencia permitiría distinguirlas."
+      },
+      "W12": {
+        "title": "Aplicaciones integradas y repaso final",
+        "recall": "Justifica una valoración desde sus supuestos y flujos de caja hasta el descuento, y comprueba si el resultado es razonable."
+      }
+    }
+  },
+  "ko": {
+    "title": "투자론",
+    "topics": {
+      "W1": {
+        "title": "투자 기초와 무위험채권",
+        "recall": "무위험채권의 현금흐름을 지급일별로 표시하고 각 지급액에 적용할 할인계수를 선택해 보세요."
+      },
+      "W2": {
+        "title": "위험채권과 이자율 기간구조",
+        "recall": "채무불이행 가능성이 있을 때 약정수익률에 반영되지 않는 요소를 설명해 보세요."
+      },
+      "W3": {
+        "title": "채권 포트폴리오 관리",
+        "recall": "수익률곡선이 평행하게 이동하지 않을 때 듀레이션 헤지가 어떤 영향을 받는지 설명해 보세요."
+      },
+      "W4": {
+        "title": "위험, 수익률과 자본배분",
+        "recall": "위험자산에 투자하는 비중을 바꾸는 것과 위험자산 포트폴리오 자체의 구성을 바꾸는 것을 구분해 보세요."
+      },
+      "W5": {
+        "title": "분산투자와 포트폴리오 선택",
+        "recall": "변동성이 큰 두 자산을 함께 보유하면 위험이 줄어들 수 있는 이유를 설명하고, 경계 사례를 하나 들어 보세요."
+      },
+      "W7": {
+        "title": "자본자산가격결정모형(CAPM)",
+        "recall": "증권시장선을 이용해 기대수익률, 요구수익률과 예상 알파를 구분해 보세요."
+      },
+      "W8": {
+        "title": "지수모형, 다요인모형과 차익거래가격결정이론(APT)",
+        "recall": "공통요인 위험과 잔차위험을 구분하고, 분산투자에 관한 가정을 밝혀 보세요."
+      },
+      "W9": {
+        "title": "성과평가와 성과요인 분석",
+        "recall": "포트폴리오를 벤치마크와 비교해 자산배분 효과와 종목선택 효과를 분리해 보세요."
+      },
+      "W10": {
+        "title": "금융시장, 거래와 레버리지",
+        "recall": "즉시 체결 가능한 주문이 호가창의 어떤 대기 주문과 차례로 체결되는지 추적한 뒤 평균 체결가격을 계산해 보세요."
+      },
+      "W11": {
+        "title": "행동재무학과 금융사",
+        "recall": "수익률에서 관찰되는 한 가지 패턴에 대해 서로 경쟁하는 두 설명을 제시하고, 둘을 구별할 증거를 찾아보세요."
+      },
+      "W12": {
+        "title": "종합 응용과 기말 복습",
+        "recall": "하나의 가치평가 결과를 놓고 가정, 현금흐름, 할인 과정을 차례로 검토한 뒤 결과가 타당한지 확인해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "投資學",
+    "topics": {
+      "W1": {
+        "title": "投資基礎與無風險債券",
+        "recall": "在時間線上標出無風險債券每筆付款的日期，並為每筆付款選擇折現因子。"
+      },
+      "W2": {
+        "title": "風險債券與利率期限結構",
+        "recall": "當借款人可能違約時，說明按承諾付款計算的收益率遺漏了哪些因素。"
+      },
+      "W3": {
+        "title": "債券投資組合管理",
+        "recall": "當收益率曲線發生非平行移動時，解釋久期對衝的效果會如何變化。"
+      },
+      "W4": {
+        "title": "風險、收益與資本配置",
+        "recall": "區分調整風險資產的配置比例與改變風險資產組合本身的構成。"
+      },
+      "W5": {
+        "title": "分散投資與投資組合選擇",
+        "recall": "解釋為什麼組合兩項高波動資產可能降低風險，並指出一種邊界情形。"
+      },
+      "W7": {
+        "title": "資本資產定價模型（CAPM）",
+        "recall": "借助證券市場線區分預期收益率、必要收益率與預測的超額收益（α）。"
+      },
+      "W8": {
+        "title": "指數模型、多因子模型與套利定價理論（APT）",
+        "recall": "區分共同因子風險與殘差風險，並說明所用的分散化假設。"
+      },
+      "W9": {
+        "title": "業績評估與歸因",
+        "recall": "將投資組合與基準比較，分別說明資產配置與證券選擇對業績的貢獻。"
+      },
+      "W10": {
+        "title": "金融市場、交易與槓桿",
+        "recall": "先按順序找出一筆可立即成交的訂單會與哪些掛單成交，再計算平均成交價。"
+      },
+      "W11": {
+        "title": "行為金融與金融史",
+        "recall": "針對一種收益率規律提出兩種不同的解釋，並指出什麼證據能區分它們。"
+      },
+      "W12": {
+        "title": "綜合應用與期末復習",
+        "recall": "針對一個估值結論，依次核對假設、現金流和折現過程，最後檢驗結果是否合理。"
+      }
+    }
+  }
+}

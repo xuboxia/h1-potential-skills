@@ -1,0 +1,73 @@
+{
+  "code": "ECON10003",
+  "title": "Introductory Macroeconomics",
+  "focus": "Name the initial equilibrium, the shock and the adjustment horizon. Draw the axes before describing a shift and distinguish identities from behavioural equations.",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "GDP and National Accounting",
+      "recall": "Classify a transaction using final production, location and timing before adding it to GDP."
+    },
+    {
+      "id": "T02",
+      "title": "Inflation, Price Indices and Interest Rates",
+      "recall": "Explain how changing a base year affects index levels and measured inflation."
+    },
+    {
+      "id": "T03",
+      "title": "Labour Markets and Business Cycles",
+      "recall": "Distinguish a change in unemployment from a change in labour-force participation."
+    },
+    {
+      "id": "T04",
+      "title": "The Keynesian Model and Multiplier",
+      "recall": "Trace a spending shock through planned expenditure and identify the relevant leakages."
+    },
+    {
+      "id": "T05",
+      "title": "Fiscal Policy and Government Debt",
+      "recall": "Reconcile a primary deficit with the change in the debt-to-output ratio."
+    },
+    {
+      "id": "T06",
+      "title": "Monetary Policy",
+      "recall": "Trace a policy rate change through demand and give one reason transmission may weaken."
+    },
+    {
+      "id": "T07",
+      "title": "The AD-AS Model",
+      "recall": "Draw the short-run and longer-run response to a supply shock, naming the adjustment mechanism."
+    },
+    {
+      "id": "T08",
+      "title": "Saving, Investment and Capital Formation",
+      "recall": "Trace how a change in saving affects investment under a stated capital mobility assumption."
+    },
+    {
+      "id": "T09",
+      "title": "Production, Living Standards and Growth Accounting",
+      "recall": "Separate capital deepening from productivity growth in an output-per-worker comparison."
+    },
+    {
+      "id": "T10",
+      "title": "The Solow-Swan Growth Model",
+      "recall": "Distinguish a transition in output per worker from a change in its long-run growth rate."
+    },
+    {
+      "id": "T11",
+      "title": "International Trade",
+      "recall": "Use opportunity costs to establish a range of mutually beneficial terms of trade."
+    },
+    {
+      "id": "T12",
+      "title": "Exchange Rates and Exchange-Rate Regimes",
+      "recall": "State the exchange-rate quotation before predicting the effect of an appreciation."
+    },
+    {
+      "id": "T13",
+      "title": "Balance of Payments and International Capital Flows",
+      "recall": "Reconcile current-account flows with saving, investment and external financing using a consistent sign convention."
+    }
+  ],
+  "edition": "starter"
+}

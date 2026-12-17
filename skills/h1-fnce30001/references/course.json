@@ -1,0 +1,63 @@
+{
+  "code": "FNCE30001",
+  "title": "Investments",
+  "focus": "Keep a timeline and a risk benchmark visible. Separate total return, systematic risk, required return and estimated alpha. Check whether a problem uses teaching weeks or stable internal IDs.",
+  "topics": [
+    {
+      "id": "W1",
+      "title": "Foundations and Risk-Free Bonds",
+      "recall": "Draw the dated payments of a risk-free bond and select the discount factor for each."
+    },
+    {
+      "id": "W2",
+      "title": "Risky Bonds and Term Structure",
+      "recall": "Explain what a promised yield omits when the borrower can default."
+    },
+    {
+      "id": "W3",
+      "title": "Managing Bond Portfolios",
+      "recall": "Explain how a duration hedge reacts to a non-parallel change in yields."
+    },
+    {
+      "id": "W4",
+      "title": "Risk, Return and Capital Allocation",
+      "recall": "Distinguish a change in risky allocation from a change in the risky portfolio itself."
+    },
+    {
+      "id": "W5",
+      "title": "Diversification and Portfolio Choice",
+      "recall": "Explain why combining two volatile assets may reduce risk and identify a boundary case."
+    },
+    {
+      "id": "W7",
+      "title": "Capital Asset Pricing Model",
+      "recall": "Distinguish expected return, required return and forecast alpha using the security market line."
+    },
+    {
+      "id": "W8",
+      "title": "Index Models, Multifactor Models and APT",
+      "recall": "Separate common-factor risk from residual risk and state the diversification assumption."
+    },
+    {
+      "id": "W9",
+      "title": "Performance Evaluation and Attribution",
+      "recall": "Compare a portfolio with a benchmark and separate allocation from security selection."
+    },
+    {
+      "id": "W10",
+      "title": "Financial Markets, Trading and Leverage",
+      "recall": "Trace which resting orders a marketable order consumes before computing the average execution price."
+    },
+    {
+      "id": "W11",
+      "title": "Behavioural Finance and Financial History",
+      "recall": "Give two competing explanations for a return pattern and identify evidence that distinguishes them."
+    },
+    {
+      "id": "W12",
+      "title": "Integrated Applications and Final Review",
+      "recall": "Trace one valuation claim through assumptions, cash flows, discounting and a plausibility check."
+    }
+  ],
+  "edition": "starter"
+}

@@ -1,0 +1,63 @@
+{
+  "code": "FNCE10002",
+  "title": "Principles of Finance",
+  "focus": "Start by aligning valuation dates, cash-flow timing and rate conventions. Have the learner state the units before any calculation.",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "Finance Foundations and Financial Mathematics I",
+      "recall": "Sketch a cash-flow timeline and explain which rate belongs to one payment period."
+    },
+    {
+      "id": "T02",
+      "title": "Financial Mathematics II",
+      "recall": "Compare an ordinary annuity with an annuity due using one shift in the timeline."
+    },
+    {
+      "id": "T03",
+      "title": "Debt",
+      "recall": "Explain why a fixed-coupon bond trades above par when its yield falls below its coupon rate."
+    },
+    {
+      "id": "T04",
+      "title": "Equity",
+      "recall": "Separate the last explicit dividend from the first dividend used in a terminal value."
+    },
+    {
+      "id": "T05",
+      "title": "Portfolio Theory and Asset Pricing I",
+      "recall": "Show how the covariance term changes a two-asset portfolio's variance."
+    },
+    {
+      "id": "T06",
+      "title": "Portfolio Theory and Asset Pricing II",
+      "recall": "Explain why total volatility and market beta can rank the same assets differently."
+    },
+    {
+      "id": "T07",
+      "title": "Capital Budgeting I",
+      "recall": "Separate an opportunity cost, a sunk cost and an incremental cash flow in a project."
+    },
+    {
+      "id": "T08",
+      "title": "Capital Budgeting II and WACC",
+      "recall": "Match project cash flows to a discount rate and identify a case where company WACC is inappropriate."
+    },
+    {
+      "id": "T09",
+      "title": "Capital Structure and Payout Policy I",
+      "recall": "Trace how leverage changes the claims on operating cash flow under a stated tax assumption."
+    },
+    {
+      "id": "T10",
+      "title": "Capital Structure and Payout Policy II",
+      "recall": "Compare two payout methods while holding investment policy fixed and naming any tax assumptions."
+    },
+    {
+      "id": "T11",
+      "title": "Introduction to Options",
+      "recall": "Sketch the payoff and profit of a long call and mark where they differ."
+    }
+  ],
+  "edition": "starter"
+}

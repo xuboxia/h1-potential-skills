@@ -1,0 +1,247 @@
+{
+  "zh-Hans": {
+    "title": "商业决策分析",
+    "topics": {
+      "T01": {
+        "title": "无概率信息的决策分析",
+        "recall": "逐列构造后悔值表，比较最小最大后悔值准则与保守准则给出的选择。"
+      },
+      "T02": {
+        "title": "风险决策与决策树",
+        "recall": "先区分决策节点与机会节点，再从树的末端逐步倒推。"
+      },
+      "T03": {
+        "title": "信息价值与贝叶斯更新",
+        "recall": "收到信号后更新各状态的概率，并确定样本信息价值的上下界。"
+      },
+      "T04": {
+        "title": "多准则决策",
+        "recall": "合并加权得分前，检查各项准则的优劣方向和计量尺度。"
+      },
+      "T05": {
+        "title": "线性规划导论",
+        "recall": "定义决策变量并注明单位，将一项资源限制写成线性约束。"
+      },
+      "T06": {
+        "title": "线性规划灵敏度分析",
+        "recall": "说明影子价格可以预测什么，以及这一预测在哪个区间内有效。"
+      },
+      "T07": {
+        "title": "线性规划应用",
+        "recall": "检查一个分配方案是否同时满足需求约束与资源平衡条件。"
+      },
+      "T08": {
+        "title": "网络模型",
+        "recall": "为一个转运点写出节点平衡式，并追踪一股流量直到目的地。"
+      },
+      "T09": {
+        "title": "整数线性规划及其应用",
+        "recall": "用二元变量表示一条逻辑蕴含关系，逐一代入所有可能的二元取值组合进行检验。"
+      },
+      "T10": {
+        "title": "蒙特卡洛模拟",
+        "recall": "根据输入分布生成一次模拟结果，区分随机变异与模拟误差。"
+      },
+      "T11": {
+        "title": "基于模拟的优化",
+        "recall": "解释为什么在两个决策方案中使用相同的随机输入，更便于比较模拟结果。"
+      }
+    }
+  },
+  "ja": {
+    "title": "経営意思決定分析",
+    "topics": {
+      "T01": {
+        "title": "確率情報がない場合の意思決定分析",
+        "recall": "リグレット表を列ごとに作成し、ミニマックス・リグレット基準と保守的な基準による選択を比較してください。"
+      },
+      "T02": {
+        "title": "リスク下の意思決定と決定木",
+        "recall": "決定節と確率節を区別してから、決定木の末端から順にさかのぼって評価してください。"
+      },
+      "T03": {
+        "title": "情報の価値とベイズ更新",
+        "recall": "シグナルを受け取った後の各状態の確率を更新し、標本情報の価値の上限と下限を求めてください。"
+      },
+      "T04": {
+        "title": "多基準意思決定",
+        "recall": "得点を加重集計する前に、各基準の評価の向きと尺度を確認してください。"
+      },
+      "T05": {
+        "title": "線形計画法入門",
+        "recall": "意思決定変数を単位とともに定義し、資源の上限を1つ、線形制約式で表してください。"
+      },
+      "T06": {
+        "title": "線形計画法の感度分析",
+        "recall": "シャドープライス（潜在価格）で何を予測できるか、その予測が有効な範囲とともに説明してください。"
+      },
+      "T07": {
+        "title": "線形計画法の応用",
+        "recall": "ある配分案が需要制約と資源の収支条件をともに満たすかを検証してください。"
+      },
+      "T08": {
+        "title": "ネットワークモデル",
+        "recall": "積み替え地点でのフローの収支式を書き、1つのフローを目的地までたどってください。"
+      },
+      "T09": {
+        "title": "整数線形計画法とその応用",
+        "recall": "論理的な含意を二値変数で表し、0と1のすべての組み合わせで成り立つか確認してください。"
+      },
+      "T10": {
+        "title": "モンテカルロ・シミュレーション",
+        "recall": "入力分布からシミュレーションの結果を1つ生成し、結果のばらつきとシミュレーション誤差を区別してください。"
+      },
+      "T11": {
+        "title": "シミュレーションによる最適化",
+        "recall": "2つの意思決定案をシミュレーションする際に、共通の乱数を使うと比較しやすくなる理由を説明してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Análisis de decisiones empresariales",
+    "topics": {
+      "T01": {
+        "title": "Análisis de decisiones sin probabilidades",
+        "recall": "Construye una matriz de arrepentimiento columna a columna y compara el criterio minimax de arrepentimiento con una elección conservadora."
+      },
+      "T02": {
+        "title": "Decisiones bajo riesgo y árboles de decisión",
+        "recall": "Distingue los nodos de decisión de los de azar antes de resolver el árbol de derecha a izquierda."
+      },
+      "T03": {
+        "title": "Valor de la información y actualización bayesiana",
+        "recall": "Actualiza las probabilidades de los estados tras observar una señal y establece una cota para el valor de la información muestral."
+      },
+      "T04": {
+        "title": "Decisiones multicriterio",
+        "recall": "Comprueba el sentido y la escala de cada criterio antes de combinar las puntuaciones ponderadas."
+      },
+      "T05": {
+        "title": "Introducción a la programación lineal",
+        "recall": "Define las variables de decisión con sus unidades y expresa un límite de recursos como una restricción lineal."
+      },
+      "T06": {
+        "title": "Análisis de sensibilidad en programación lineal",
+        "recall": "Explica qué permite predecir un precio sombra y dentro de qué intervalo es válida esa predicción."
+      },
+      "T07": {
+        "title": "Aplicaciones de la programación lineal",
+        "recall": "Comprueba si una asignación propuesta respeta tanto las restricciones de demanda como los balances de recursos."
+      },
+      "T08": {
+        "title": "Modelos de redes",
+        "recall": "Escribe el balance de un nodo de transbordo y sigue el recorrido de un flujo hasta su destino."
+      },
+      "T09": {
+        "title": "Programación lineal entera y aplicaciones",
+        "recall": "Expresa una implicación lógica con variables binarias y compruébala para todas las combinaciones posibles."
+      },
+      "T10": {
+        "title": "Simulación de Montecarlo",
+        "recall": "Muestra cómo se obtiene un resultado simulado a partir de una distribución de entrada y distingue la variabilidad del error de simulación."
+      },
+      "T11": {
+        "title": "Optimización mediante simulación",
+        "recall": "Explica por qué usar las mismas entradas aleatorias facilita comparar dos decisiones simuladas."
+      }
+    }
+  },
+  "ko": {
+    "title": "경영 의사결정 분석",
+    "topics": {
+      "T01": {
+        "title": "확률 정보가 없는 상황의 의사결정",
+        "recall": "후회표를 열별로 작성하고, 최대후회 최소화 기준에 따른 선택과 보수적 기준에 따른 선택을 비교해 보세요."
+      },
+      "T02": {
+        "title": "위험하의 의사결정과 의사결정나무",
+        "recall": "의사결정 마디와 확률 마디를 구분한 뒤 나무의 끝에서부터 거꾸로 계산해 보세요."
+      },
+      "T03": {
+        "title": "정보의 가치와 베이즈 갱신",
+        "recall": "신호를 관측한 뒤 각 상태의 확률을 갱신하고, 표본정보의 가치가 가질 수 있는 범위를 구해 보세요."
+      },
+      "T04": {
+        "title": "다기준 의사결정",
+        "recall": "가중점수를 합산하기 전에 각 기준의 측정 척도와 어느 방향이 유리한지 확인해 보세요."
+      },
+      "T05": {
+        "title": "선형계획법 입문",
+        "recall": "의사결정변수를 단위와 함께 정의하고 자원 한도 하나를 선형 제약식으로 나타내 보세요."
+      },
+      "T06": {
+        "title": "선형계획법의 민감도 분석",
+        "recall": "잠재가격이 어떤 변화를 예측하는지 설명하고, 그 예측이 유효한 구간을 밝혀 보세요."
+      },
+      "T07": {
+        "title": "선형계획법의 응용",
+        "recall": "제안된 배분안이 수요 제약과 자원 수지 균형을 모두 만족하는지 검토해 보세요."
+      },
+      "T08": {
+        "title": "네트워크 모형",
+        "recall": "환적 지점의 흐름 균형식을 작성하고 물량이 목적지까지 이동하는 경로를 추적해 보세요."
+      },
+      "T09": {
+        "title": "정수선형계획법과 응용",
+        "recall": "조건 사이의 논리적 함의를 이진변수로 표현하고 가능한 모든 0과 1의 조합으로 검증해 보세요."
+      },
+      "T10": {
+        "title": "몬테카를로 시뮬레이션",
+        "recall": "입력분포에서 모의실험 결과를 얻는 과정을 설명하고, 결과 자체의 변동과 시뮬레이션 추정오차를 구분해 보세요."
+      },
+      "T11": {
+        "title": "시뮬레이션 기반 최적화",
+        "recall": "두 의사결정 대안을 모의실험할 때 같은 난수 입력을 사용하면 비교가 쉬워지는 이유를 설명해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "商業決策分析",
+    "topics": {
+      "T01": {
+        "title": "無概率信息的決策分析",
+        "recall": "逐列構造後悔值表，比較最小最大後悔值准則與保守准則給出的選擇。"
+      },
+      "T02": {
+        "title": "風險決策與決策樹",
+        "recall": "先區分決策節點與機會節點，再從樹的末端逐步倒推。"
+      },
+      "T03": {
+        "title": "信息價值與貝葉斯更新",
+        "recall": "收到信號後更新各狀態的概率，並確定樣本信息價值的上下界。"
+      },
+      "T04": {
+        "title": "多准則決策",
+        "recall": "合併加權得分前，檢查各項准則的優劣方向和計量尺度。"
+      },
+      "T05": {
+        "title": "線性規劃導論",
+        "recall": "定義決策變量並注明單位，將一項資源限制寫成線性約束。"
+      },
+      "T06": {
+        "title": "線性規劃靈敏度分析",
+        "recall": "說明影子價格可以預測什麼，以及這一預測在哪個區間內有效。"
+      },
+      "T07": {
+        "title": "線性規劃應用",
+        "recall": "檢查一個分配方案是否同時滿足需求約束與資源平衡條件。"
+      },
+      "T08": {
+        "title": "網絡模型",
+        "recall": "為一個轉運點寫出節點平衡式，並追蹤一股流量直到目的地。"
+      },
+      "T09": {
+        "title": "整數線性規劃及其應用",
+        "recall": "用二元變量表示一條邏輯蘊含關係，逐一代入所有可能的二元取值組合進行檢驗。"
+      },
+      "T10": {
+        "title": "蒙特卡洛模擬",
+        "recall": "根據輸入分布生成一次模擬結果，區分隨機變異與模擬誤差。"
+      },
+      "T11": {
+        "title": "基於模擬的優化",
+        "recall": "解釋為什麼在兩個決策方案中使用相同的隨機輸入，更便於比較模擬結果。"
+      }
+    }
+  }
+}

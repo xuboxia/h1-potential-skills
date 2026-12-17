@@ -1,0 +1,63 @@
+{
+  "code": "MGMT20005",
+  "title": "Business Decision Analysis",
+  "focus": "Identify the objective and information available at the decision point. For optimisation, state variables, units, constraints and a feasibility check.",
+  "topics": [
+    {
+      "id": "T01",
+      "title": "Decision Analysis without Probabilities",
+      "recall": "Build a regret table column by column and compare minimax regret with a conservative choice."
+    },
+    {
+      "id": "T02",
+      "title": "Decision Making under Risk and Decision Trees",
+      "recall": "Distinguish a decision node from a chance node before rolling a tree backwards."
+    },
+    {
+      "id": "T03",
+      "title": "Value of Information and Bayesian Updating",
+      "recall": "Update state probabilities after a signal and bound the value of sample information."
+    },
+    {
+      "id": "T04",
+      "title": "Multi-Criteria Decision Making",
+      "recall": "Check the direction and scale of each criterion before combining weighted scores."
+    },
+    {
+      "id": "T05",
+      "title": "Introduction to Linear Programming",
+      "recall": "Define decision variables with units and translate one resource limit into a linear constraint."
+    },
+    {
+      "id": "T06",
+      "title": "Sensitivity Analysis in Linear Programming",
+      "recall": "Explain what a shadow price predicts and the interval over which that prediction is justified."
+    },
+    {
+      "id": "T07",
+      "title": "Linear Programming Applications",
+      "recall": "Test a proposed allocation against both demand constraints and resource balances."
+    },
+    {
+      "id": "T08",
+      "title": "Network Models",
+      "recall": "Write node balance for a transshipment point and trace a flow to its destination."
+    },
+    {
+      "id": "T09",
+      "title": "Integer Linear Programming and Applications",
+      "recall": "Express a logical implication with binary variables and test it against all binary cases."
+    },
+    {
+      "id": "T10",
+      "title": "Monte Carlo Simulation",
+      "recall": "Map an input distribution to a simulated outcome and separate variation from simulation error."
+    },
+    {
+      "id": "T11",
+      "title": "Simulation-Based Optimisation",
+      "recall": "Explain how shared random inputs make two simulated decisions easier to compare."
+    }
+  ],
+  "edition": "starter"
+}

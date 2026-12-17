@@ -1,0 +1,387 @@
+{
+  "zh-Hans": {
+    "title": "数据处理基础",
+    "topics": {
+      "T01": {
+        "title": "数据与模型",
+        "recall": "说明表中的每一行代表什么，并区分观测单位与预测目标。"
+      },
+      "T02": {
+        "title": "数据表与 pandas",
+        "recall": "连接含有重复键的两张表时，先预测结果会有多少行，再说明如何验证。"
+      },
+      "T03": {
+        "title": "数据格式与数据库",
+        "recall": "分别用嵌套文档和关联表表示一个可重复出现的字段，确保信息完整保留。"
+      },
+      "T04": {
+        "title": "数据质量与抽样",
+        "recall": "指出哪些人没有机会进入样本，并区分选择偏差与记录错误。"
+      },
+      "T05": {
+        "title": "网页数据采集",
+        "recall": "说明如何通过一次获准的请求获取公开数据并整理成表，再说明如何处理缺失字段。"
+      },
+      "T06": {
+        "title": "文本处理与正则表达式",
+        "recall": "解释分词方式如何影响匹配结果，并用一个反例检验正则表达式。"
+      },
+      "T07": {
+        "title": "文档表示",
+        "recall": "比较一个普遍出现的高频词对词频计数和加权文档向量的影响。"
+      },
+      "T08": {
+        "title": "距离度量与数据可视化",
+        "recall": "预测改变计量单位会怎样影响距离，并说明何时需要标准化。"
+      },
+      "T09": {
+        "title": "聚类",
+        "recall": "分别按两种簇间距离准则完成一次合并，并解释结果为何不同。"
+      },
+      "T10": {
+        "title": "降维",
+        "recall": "说明第一主成分保留了哪些信息，又可能掩盖哪些信息。"
+      },
+      "T11": {
+        "title": "相关性",
+        "recall": "说明一个离群值或一个子群体如何改变观测到的相关性。"
+      },
+      "T12": {
+        "title": "熵与互信息",
+        "recall": "用一张小型列联表比较观测某个特征前后的不确定性。"
+      },
+      "T13": {
+        "title": "分类",
+        "recall": "判断哪一类分类错误的代价最高，据此选择合适的评价指标。"
+      },
+      "T14": {
+        "title": "回归与模型评估",
+        "recall": "指出模型评估的哪些环节可能发生数据泄漏，并说明如何分开拟合与测试。"
+      },
+      "T15": {
+        "title": "隐私与伦理",
+        "recall": "解释组合多个间接标识符如何改变信息泄露风险，并提出减少数据收集的办法。"
+      },
+      "T16": {
+        "title": "推荐系统",
+        "recall": "区分用户相似度与物品相似度，并说明冷启动如何影响这两种方法。"
+      },
+      "T17": {
+        "title": "记录链接",
+        "recall": "区分生成候选配对与判定配对是否匹配这两个步骤，说明各自可能造成哪些错误。"
+      },
+      "T18": {
+        "title": "安全与生成式 AI",
+        "recall": "说明如何将不可信文档与系统指令分开，并核实模型生成的一项说法。"
+      }
+    }
+  },
+  "ja": {
+    "title": "データ処理の基礎",
+    "topics": {
+      "T01": {
+        "title": "データとモデル",
+        "recall": "表の1行が何を表すかを定義し、観測単位と予測対象の違いを説明してください。"
+      },
+      "T02": {
+        "title": "表形式データと pandas",
+        "recall": "キーに重複がある表を結合すると何行になるかを予測し、その確かめ方を説明してください。"
+      },
+      "T03": {
+        "title": "データ形式とデータベース",
+        "recall": "複数の値を取るフィールドを、入れ子構造の文書と関連付けた複数の表で、情報を失わずに表現してください。"
+      },
+      "T04": {
+        "title": "データの品質と標本抽出",
+        "recall": "誰が標本に含まれ得ないかを特定し、選択バイアスと記録ミスを区別してください。"
+      },
+      "T05": {
+        "title": "ウェブからのデータ収集",
+        "recall": "許可されたリクエストを1回送って公開データを取得し、表に整理するまでの流れをたどり、欠落したフィールドの扱いを説明してください。"
+      },
+      "T06": {
+        "title": "テキスト処理と正規表現",
+        "recall": "トークンの分割方法がマッチ結果にどう影響するかを説明し、反例を1つ使ってパターンを検証してください。"
+      },
+      "T07": {
+        "title": "文書の表現方法",
+        "recall": "多くの文書に頻出する語が、単語の出現回数に基づく表現と重み付き文書ベクトルに与える影響を比較してください。"
+      },
+      "T08": {
+        "title": "距離と可視化",
+        "recall": "測定単位を変えると距離がどう変わるかを予測し、どのような場合に標準化が重要になるかを示してください。"
+      },
+      "T09": {
+        "title": "クラスタリング",
+        "recall": "2種類の連結法でクラスタを1回ずつ併合し、結果が異なる理由を説明してください。"
+      },
+      "T10": {
+        "title": "次元削減",
+        "recall": "第1主成分にどのような情報が残り、どのような情報が見えにくくなるかを説明してください。"
+      },
+      "T11": {
+        "title": "相関",
+        "recall": "外れ値や特定の部分集団によって、観測された相関がどう変わり得るかを説明してください。"
+      },
+      "T12": {
+        "title": "エントロピーと相互情報量",
+        "recall": "小さな分割表を使い、ある特徴量を観測する前後で不確実性を比較してください。"
+      },
+      "T13": {
+        "title": "分類",
+        "recall": "どの種類の誤分類が最も大きな損失をもたらすかを特定し、その損失に適した評価指標を選んでください。"
+      },
+      "T14": {
+        "title": "回帰とモデル評価",
+        "recall": "モデル評価のどこでデータリークが起こり得るかを特定し、学習とテストを切り分けてください。"
+      },
+      "T15": {
+        "title": "プライバシーと倫理",
+        "recall": "複数の間接識別子を組み合わせると情報開示のリスクがどう変わるかを説明し、扱うデータを必要最小限に抑える方法を提案してください。"
+      },
+      "T16": {
+        "title": "推薦システム",
+        "recall": "ユーザー間の類似度とアイテム間の類似度を区別し、コールドスタートがそれぞれにどう影響するかを示してください。"
+      },
+      "T17": {
+        "title": "レコードリンケージ（名寄せ）",
+        "recall": "候補ペアの生成と、ペアが一致するかどうかの分類を区別し、各段階でどのような誤りが起こり得るかを説明してください。"
+      },
+      "T18": {
+        "title": "セキュリティと生成 AI",
+        "recall": "信頼できない文書をシステムの指示と切り分ける方法を説明し、生成された記述を1つ検証してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Fundamentos del procesamiento de datos",
+    "topics": {
+      "T01": {
+        "title": "Datos y modelos",
+        "recall": "Define qué representa una fila y distingue la unidad de observación de la variable objetivo."
+      },
+      "T02": {
+        "title": "Tablas y pandas",
+        "recall": "Predice cuántas filas tendrá el resultado de unir dos tablas con claves repetidas y explica cómo comprobarlo."
+      },
+      "T03": {
+        "title": "Formatos de datos y bases de datos",
+        "recall": "Representa un campo que admite varios valores en un documento anidado y en tablas relacionadas sin perder información."
+      },
+      "T04": {
+        "title": "Calidad de los datos y muestreo",
+        "recall": "Identifica quién queda excluido de la muestra y distingue el sesgo de selección de un error de registro."
+      },
+      "T05": {
+        "title": "Recopilación de datos de la web",
+        "recall": "Describe cómo pasar de una solicitud autorizada de datos públicos a una tabla y explica cómo tratar los campos ausentes."
+      },
+      "T06": {
+        "title": "Procesamiento de texto y expresiones regulares",
+        "recall": "Explica cómo influye la tokenización en las coincidencias y pon a prueba una expresión regular con un contraejemplo."
+      },
+      "T07": {
+        "title": "Representación de documentos",
+        "recall": "Compara el efecto de un término común a muchos documentos en los recuentos y en los vectores de documentos ponderados."
+      },
+      "T08": {
+        "title": "Distancias y visualización",
+        "recall": "Predice cómo afecta un cambio de unidades a las distancias e indica cuándo conviene estandarizar los datos."
+      },
+      "T09": {
+        "title": "Agrupamiento",
+        "recall": "Realiza una fusión de grupos con dos criterios de enlace distintos y explica por qué cambian los resultados."
+      },
+      "T10": {
+        "title": "Reducción de la dimensionalidad",
+        "recall": "Explica qué información conserva el primer componente principal y qué puede ocultar."
+      },
+      "T11": {
+        "title": "Correlación",
+        "recall": "Describe cómo un valor atípico o un subgrupo puede alterar la correlación observada."
+      },
+      "T12": {
+        "title": "Entropía e información mutua",
+        "recall": "Usa una tabla de contingencia pequeña para comparar la incertidumbre antes y después de observar una característica."
+      },
+      "T13": {
+        "title": "Clasificación",
+        "recall": "Identifica qué error de clasificación resulta más costoso y elige una métrica que refleje ese coste."
+      },
+      "T14": {
+        "title": "Regresión y evaluación",
+        "recall": "Localiza una posible fuga de información al evaluar un modelo y separa los datos de ajuste de los de prueba."
+      },
+      "T15": {
+        "title": "Privacidad y ética",
+        "recall": "Explica cómo cambia el riesgo de identificar a una persona al combinar identificadores indirectos y propone qué datos podrías omitir."
+      },
+      "T16": {
+        "title": "Sistemas de recomendación",
+        "recall": "Distingue la similitud entre usuarios de la similitud entre artículos y muestra cómo afecta a ambas el arranque en frío."
+      },
+      "T17": {
+        "title": "Vinculación de registros",
+        "recall": "Distingue la generación de pares candidatos de su clasificación y explica qué errores puede introducir cada etapa."
+      },
+      "T18": {
+        "title": "Seguridad e IA generativa",
+        "recall": "Explica cómo separar los documentos no fiables de las instrucciones del sistema y cómo comprobar una afirmación generada por IA."
+      }
+    }
+  },
+  "ko": {
+    "title": "데이터 처리 기초",
+    "topics": {
+      "T01": {
+        "title": "데이터와 모델",
+        "recall": "표에서 한 행이 무엇을 나타내는지 정의하고 관측 단위와 예측 대상을 구분해 보세요."
+      },
+      "T02": {
+        "title": "테이블과 pandas",
+        "recall": "키 값이 중복된 두 테이블을 조인하면 결과가 몇 행이 될지 예측하고, 이를 확인하는 방법을 설명해 보세요."
+      },
+      "T03": {
+        "title": "데이터 형식과 데이터베이스",
+        "recall": "여러 값이 반복해서 나타날 수 있는 필드를 중첩 문서와 서로 연결된 테이블로 각각 표현해 보세요. 정보가 빠지지 않았는지 확인하세요."
+      },
+      "T04": {
+        "title": "데이터 품질과 표본추출",
+        "recall": "표본에 포함될 기회가 없는 사람이 누구인지 찾아보고, 선택 편향과 기록 오류를 구분해 보세요."
+      },
+      "T05": {
+        "title": "웹 데이터 수집",
+        "recall": "허용된 요청 한 건으로 공개 데이터를 받아 표로 정리하는 과정을 설명하고, 누락된 필드를 어떻게 처리할지 정해 보세요."
+      },
+      "T06": {
+        "title": "텍스트 처리와 정규 표현식",
+        "recall": "토큰화 방식에 따라 일치 결과가 어떻게 달라지는지 설명하고, 반례 하나로 정규 표현식을 검증해 보세요."
+      },
+      "T07": {
+        "title": "문서 표현",
+        "recall": "여러 문서에 공통으로 자주 등장하는 단어가 단순 빈도 벡터와 가중치를 적용한 문서 벡터에 각각 어떤 영향을 주는지 비교해 보세요."
+      },
+      "T08": {
+        "title": "거리 측정과 시각화",
+        "recall": "측정 단위를 바꾸면 데이터 간 거리가 어떻게 달라질지 예측하고, 언제 표준화가 필요한지 설명해 보세요."
+      },
+      "T09": {
+        "title": "군집화",
+        "recall": "서로 다른 두 연결 기준으로 군집을 한 번씩 병합해 보고, 결과가 달라지는 이유를 설명해 보세요."
+      },
+      "T10": {
+        "title": "차원 축소",
+        "recall": "제1주성분이 어떤 정보를 보존하는지, 어떤 정보가 가려질 수 있는지 설명해 보세요."
+      },
+      "T11": {
+        "title": "상관관계",
+        "recall": "이상치나 특정 하위 집단이 관측된 상관계수를 어떻게 바꿀 수 있는지 설명해 보세요."
+      },
+      "T12": {
+        "title": "엔트로피와 상호 정보량",
+        "recall": "작은 분할표를 이용해 특정 특성을 관측하기 전과 후의 불확실성을 비교해 보세요."
+      },
+      "T13": {
+        "title": "분류",
+        "recall": "어떤 분류 오류의 비용이 가장 큰지 판단하고 그 비용을 반영하는 평가 지표를 선택해 보세요."
+      },
+      "T14": {
+        "title": "회귀와 모델 평가",
+        "recall": "모델 평가 과정에서 데이터 누수가 발생할 수 있는 지점을 찾고, 모델 적합 단계와 테스트 단계를 구분해 보세요."
+      },
+      "T15": {
+        "title": "개인정보 보호와 윤리",
+        "recall": "여러 간접 식별자를 결합하면 개인을 알아낼 위험이 어떻게 달라지는지 설명하고, 수집할 데이터를 최소화할 방법을 제안해 보세요."
+      },
+      "T16": {
+        "title": "추천 시스템",
+        "recall": "사용자 간 유사도와 항목 간 유사도를 구분하고, 콜드 스타트 문제가 각각에 어떤 영향을 주는지 예를 들어 보세요."
+      },
+      "T17": {
+        "title": "레코드 연계",
+        "recall": "후보 쌍 생성과 쌍별 일치 여부 판정을 구분하고, 각 단계에서 발생할 수 있는 오류를 설명해 보세요."
+      },
+      "T18": {
+        "title": "보안과 생성형 AI",
+        "recall": "신뢰할 수 없는 문서의 내용을 시스템 지시와 분리하는 방법을 설명하고, AI가 생성한 주장 하나를 검증해 보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "數據處理基礎",
+    "topics": {
+      "T01": {
+        "title": "數據與模型",
+        "recall": "說明表中的每一行代表什麼，並區分觀測單位與預測目標。"
+      },
+      "T02": {
+        "title": "數據表與 pandas",
+        "recall": "連接含有重復鍵的兩張表時，先預測結果會有多少行，再說明如何驗證。"
+      },
+      "T03": {
+        "title": "數據格式與數據庫",
+        "recall": "分別用嵌套文檔和關聯表表示一個可重復出現的字段，確保信息完整保留。"
+      },
+      "T04": {
+        "title": "數據質量與抽樣",
+        "recall": "指出哪些人沒有機會進入樣本，並區分選擇偏差與記錄錯誤。"
+      },
+      "T05": {
+        "title": "網頁數據採集",
+        "recall": "說明如何通過一次獲准的請求獲取公開數據並整理成表，再說明如何處理缺失字段。"
+      },
+      "T06": {
+        "title": "文本處理與正則表達式",
+        "recall": "解釋分詞方式如何影響匹配結果，並用一個反例檢驗正則表達式。"
+      },
+      "T07": {
+        "title": "文檔表示",
+        "recall": "比較一個普遍出現的高頻詞對詞頻計數和加權文檔向量的影響。"
+      },
+      "T08": {
+        "title": "距離度量與數據可視化",
+        "recall": "預測改變計量單位會怎樣影響距離，並說明何時需要標準化。"
+      },
+      "T09": {
+        "title": "聚類",
+        "recall": "分別按兩種簇間距離准則完成一次合併，並解釋結果為何不同。"
+      },
+      "T10": {
+        "title": "降維",
+        "recall": "說明第一主成分保留了哪些信息，又可能掩蓋哪些信息。"
+      },
+      "T11": {
+        "title": "相關性",
+        "recall": "說明一個離群值或一個子群體如何改變觀測到的相關性。"
+      },
+      "T12": {
+        "title": "熵與互信息",
+        "recall": "用一張小型列聯表比較觀測某個特徵前後的不確定性。"
+      },
+      "T13": {
+        "title": "分類",
+        "recall": "判斷哪一類分類錯誤的代價最高，據此選擇合適的評價指標。"
+      },
+      "T14": {
+        "title": "回歸與模型評估",
+        "recall": "指出模型評估的哪些環節可能發生數據洩漏，並說明如何分開擬合與測試。"
+      },
+      "T15": {
+        "title": "隱私與倫理",
+        "recall": "解釋組合多個間接標識符如何改變信息洩露風險，並提出減少數據收集的辦法。"
+      },
+      "T16": {
+        "title": "推薦系統",
+        "recall": "區分用戶相似度與物品相似度，並說明冷啓動如何影響這兩種方法。"
+      },
+      "T17": {
+        "title": "記錄鏈接",
+        "recall": "區分生成候選配對與判定配對是否匹配這兩個步驟，說明各自可能造成哪些錯誤。"
+      },
+      "T18": {
+        "title": "安全與生成式 AI",
+        "recall": "說明如何將不可信文檔與系統指令分開，並覈實模型生成的一項說法。"
+      }
+    }
+  }
+}

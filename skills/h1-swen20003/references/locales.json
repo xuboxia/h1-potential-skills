@@ -1,0 +1,167 @@
+{
+  "zh-Hans": {
+    "title": "面向对象软件开发",
+    "topics": {
+      "T01": {
+        "title": "Java 基础",
+        "recall": "比较 Java 中的 `double x = 5 / 2;` 和 `double y = 5 / 2.0;`，写出两个变量的值，并指出类型转换发生在什么时候。"
+      },
+      "T02": {
+        "title": "类、对象与封装",
+        "recall": "指出一个类的不变式，并举例说明对外暴露可变字段会怎样破坏它。"
+      },
+      "T03": {
+        "title": "继承与多态",
+        "recall": "用一个继承示例区分编译期的方法选择与运行时的动态分派。"
+      },
+      "T04": {
+        "title": "JavaFX 与事件处理",
+        "recall": "追踪一次用户事件从 JavaFX 事件源到事件处理器的传递过程，并说明它最终引起了什么可见的状态变化。"
+      },
+      "T05": {
+        "title": "数组、字符串与包装类",
+        "recall": "预测复制数组引用后会发生什么变化，并与不可变字符串的行为进行比较。"
+      },
+      "T06": {
+        "title": "Git 与版本控制",
+        "recall": "同一个文件在暂存前后都被修改过，说明这时执行提交会包含哪些内容。"
+      },
+      "T14": {
+        "title": "异常与错误处理",
+        "recall": "追踪异常在 try、catch 和 finally 代码块中的传播过程，找出第一个匹配的异常处理器。"
+      }
+    }
+  },
+  "ja": {
+    "title": "オブジェクト指向ソフトウェア開発",
+    "topics": {
+      "T01": {
+        "title": "Java の基礎",
+        "recall": "Java の `double x = 5 / 2;` と `double y = 5 / 2.0;` を比較し、両方の変数の値と型変換が行われるタイミングを示してください。"
+      },
+      "T02": {
+        "title": "クラス、オブジェクト、カプセル化",
+        "recall": "クラスの不変条件を1つ挙げ、変更可能なフィールドを公開するとその条件がどう破られ得るかを示してください。"
+      },
+      "T03": {
+        "title": "継承とポリモーフィズム",
+        "recall": "継承の例を使い、コンパイル時のメソッド選択と実行時の動的ディスパッチを区別してください。"
+      },
+      "T04": {
+        "title": "JavaFX とイベント処理",
+        "recall": "JavaFX でユーザー操作に伴うイベントが発生元からハンドラに伝わり、画面上の状態が変わるまでをたどってください。"
+      },
+      "T05": {
+        "title": "配列、文字列、ラッパークラス",
+        "recall": "配列への参照をコピーすると何が変わるかを予測し、不変な文字列の場合と比較してください。"
+      },
+      "T06": {
+        "title": "Git とバージョン管理",
+        "recall": "同じファイルをステージングの前後に編集した場合、どの内容がコミットされるかを説明してください。"
+      },
+      "T14": {
+        "title": "例外と例外処理",
+        "recall": "try、catch、finally の各ブロックを通る例外の伝播をたどり、最初に一致する例外ハンドラを特定してください。"
+      }
+    }
+  },
+  "es": {
+    "title": "Desarrollo de software orientado a objetos",
+    "topics": {
+      "T01": {
+        "title": "Fundamentos de Java",
+        "recall": "En Java, compara «double x = 5 / 2;» con «double y = 5 / 2.0;». Indica ambos valores y explica cuándo ocurre la conversión de tipo."
+      },
+      "T02": {
+        "title": "Clases, objetos y encapsulación",
+        "recall": "Identifica un invariante de clase y muestra cómo exponer un campo mutable podría vulnerarlo."
+      },
+      "T03": {
+        "title": "Herencia y polimorfismo",
+        "recall": "En un ejemplo de herencia, distingue la selección del método en tiempo de compilación del despacho dinámico en tiempo de ejecución."
+      },
+      "T04": {
+        "title": "JavaFX y gestión de eventos",
+        "recall": "Sigue un evento de usuario desde su origen en JavaFX hasta un cambio de estado visible, pasando por el manejador del evento."
+      },
+      "T05": {
+        "title": "Arrays, cadenas y clases envoltorio",
+        "recall": "Predice qué cambia al copiar la referencia a un array y compara el resultado con el caso de una cadena inmutable."
+      },
+      "T06": {
+        "title": "Git y control de versiones",
+        "recall": "Explica qué contenido incluiría el commit si editaras un archivo antes y después de añadirlo al área de preparación de Git."
+      },
+      "T14": {
+        "title": "Excepciones y gestión de errores",
+        "recall": "Sigue la propagación de una excepción a través de try, catch y finally e identifica el primer bloque catch que puede capturarla."
+      }
+    }
+  },
+  "ko": {
+    "title": "객체지향 소프트웨어 개발",
+    "topics": {
+      "T01": {
+        "title": "Java 기초",
+        "recall": "Java에서 double x = 5 / 2; 와 double y = 5 / 2.0; 을 비교해 보세요. 두 변수의 값을 각각 구하고 형 변환이 일어나는 시점을 밝혀 보세요."
+      },
+      "T02": {
+        "title": "클래스, 객체와 캡슐화",
+        "recall": "클래스의 불변조건 하나를 정하고, 외부에 공개된 변경 가능한 필드 때문에 그 조건이 깨지는 예를 들어 보세요."
+      },
+      "T03": {
+        "title": "상속과 다형성",
+        "recall": "상속 예제를 이용해 컴파일 시점의 메서드 선택과 실행 시점의 동적 디스패치를 구분해 보세요."
+      },
+      "T04": {
+        "title": "JavaFX와 이벤트 처리",
+        "recall": "사용자 이벤트가 JavaFX의 이벤트 소스에서 핸들러를 거쳐 화면의 상태 변화로 이어지는 과정을 추적해 보세요."
+      },
+      "T05": {
+        "title": "배열, 문자열과 래퍼 클래스",
+        "recall": "배열 참조를 복사한 뒤 원소를 수정하면 무엇이 달라질지 예측하고, 불변 문자열의 경우와 비교해 보세요."
+      },
+      "T06": {
+        "title": "Git과 버전 관리",
+        "recall": "파일을 스테이징하기 전과 후에 각각 수정했다면 어떤 내용이 커밋되는지 설명해 보세요."
+      },
+      "T14": {
+        "title": "예외와 오류 처리",
+        "recall": "try, catch, finally 블록을 거치는 예외의 전파 과정을 추적하고 해당 예외를 처음으로 처리하는 핸들러를 찾아보세요."
+      }
+    }
+  },
+  "zh-Hant": {
+    "title": "面向對象軟件開發",
+    "topics": {
+      "T01": {
+        "title": "Java 基礎",
+        "recall": "比較 Java 中的 `double x = 5 / 2;` 和 `double y = 5 / 2.0;`，寫出兩個變量的值，並指出類型轉換發生在什麼時候。"
+      },
+      "T02": {
+        "title": "類、對象與封裝",
+        "recall": "指出一個類的不變式，並舉例說明對外暴露可變字段會怎樣破壞它。"
+      },
+      "T03": {
+        "title": "繼承與多態",
+        "recall": "用一個繼承示例區分編譯期的方法選擇與運行時的動態分派。"
+      },
+      "T04": {
+        "title": "JavaFX 與事件處理",
+        "recall": "追蹤一次用戶事件從 JavaFX 事件源到事件處理器的傳遞過程，並說明它最終引起了什麼可見的狀態變化。"
+      },
+      "T05": {
+        "title": "數組、字符串與包裝類",
+        "recall": "預測複製數組引用後會發生什麼變化，並與不可變字符串的行為進行比較。"
+      },
+      "T06": {
+        "title": "Git 與版本控制",
+        "recall": "同一個文件在暫存前後都被修改過，說明這時執行提交會包含哪些內容。"
+      },
+      "T14": {
+        "title": "異常與錯誤處理",
+        "recall": "追蹤異常在 try、catch 和 finally 代碼塊中的傳播過程，找出第一個匹配的異常處理器。"
+      }
+    }
+  }
+}

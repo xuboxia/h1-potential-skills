@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · ECON10003 · Introductory Macroeconomics"
+  short_description: "Study ECON10003 and resume your review queue"
+  default_prompt: "Use $h1-econ10003 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."

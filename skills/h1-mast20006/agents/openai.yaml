@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 · MAST20006 · Probability for Statistics"
+  short_description: "Study MAST20006 and resume your review queue"
+  default_prompt: "Use $h1-mast20006 to show my progress and ask one question in my preferred language. Follow my saved preferences or normal conversation, ignoring the language of this default prompt."
