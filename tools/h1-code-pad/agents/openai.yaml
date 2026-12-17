@@ -1,0 +1,4 @@
+interface:
+  display_name: "H1 Code Pad"
+  short_description: "Write a code answer and choose the chat to review it"
+  default_prompt: "Use $h1-code-pad to open my floating coding panel. I’ll choose the chat and submit the answer myself."

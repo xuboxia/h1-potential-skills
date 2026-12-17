@@ -1,6 +1,6 @@
 # H1 Potential · Agent Skills
 
-[Choose a subject](https://h1potential.com/) · [中文下载页](https://h1potential.com/?lang=zh) · [Codex Pencil](https://github.com/xuboxia/codex-pencil) · [MIT](LICENSE)
+[Choose a subject](https://h1potential.com/) · [中文下载页](https://h1potential.com/?lang=zh) · [Codex Pencil](https://github.com/xuboxia/codex-pencil) · [H1 Code Pad](tools/h1-code-pad/) · [MIT](LICENSE)
 
 Choose a subject. Start with one question. Come back to the same place next time.
 
